@@ -5,8 +5,157 @@
     <link>https://fc-han.github.io/fishery-paper/</link>
     <description>每天自动抓取渔业 / 水产 / 海洋领域新论文，AI 中文速览 + 多维标签</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://fc-han.github.io/fishery-paper/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A value-added tax-integrated recovery scheme for abandoned, lost or discarded fishing gear: evidence from Vietnam’s small-scale fisheries and implications for circular economy policy</title>
+      <link>https://doi.org/10.1186/s42055-026-00134-4</link>
+      <guid isPermaLink="false">10.1186/s42055-026-00134-4</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Sustainable Earth Reviews · 2026-12-03
+
+越南约9万艘机动渔船产生的废弃、丢失或遗弃渔具（ALDFG）是持续性的海洋污染源，现有管理以打捞处置的线性模式为主，缺乏循环回收渠道。基于REVFIN项目在三个沿海省份1525名渔民调查数据的再分析，结合越南增值税（VAT）框架的监管分析与情景测算，设计了将VAT返还与认证旧渔具交回挂钩的回收方案：渔民平均将97.8%的报废渔具带回船上、95.9%愿无条件交回、89.4%以约6000–8000越南盾/kg私下卖给废品商，仅约4%进入港口收集点而无法溯源计入正规回收；方案拟按等质量旧渔具认证交回返还新渔具已付的5% VAT（网具约8500越南盾/kg），废料收益为渔民现有收入、返还为唯一增量激励。情景计算显示，若船队4%、30%、75%正式参与且网具按年更换，年损失VAT收入约11、75、186亿越南盾，两至三年更换周期则减半或降至三分之一；行政成本为假设值而非实测，样本非概率抽样且关键参数不确定，结果仅为指示性，包括船队外渔具流入的“眼镜蛇效应”等欺诈风险须在受控试点中检验后方可推广。
+
+标签：捕捞技术与兼捕、经济与社会政策、加工品质与食品、东南亚与西太]]></description>
+      <category>捕捞技术与兼捕</category>
+      <category>经济与社会政策</category>
+      <category>加工品质与食品</category>
+      <category>东南亚与西太</category>
+    </item>
+    <item>
+      <title>The dialectics of isolation in small-scale fisheries of the Baja California Peninsula</title>
+      <link>https://doi.org/10.1186/s13002-026-00996-0</link>
+      <guid isPermaLink="false">10.1186/s13002-026-00996-0</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Ethnobiology and Ethnomedicine · 2026-12-03
+
+以墨西哥下加利福尼亚半岛太平洋沿岸的采捕渔业为对象，探讨隔离（地理、经济、制度与社会信息维度）如何塑造集体知识与自治成本。2014–2016年海洋热浪后，2016–2025年监测显示：蒂华纳与恩塞纳达附近出现海胆 barren，龙虾和鲍鱼仅出现在6%和4%的样带中；而在偏远合作社区域（FEDECOOP），巨藻恢复或转为南部棕榈藻，龙虾和鲍鱼分别出现在55–68%和24–42%的样带中。作者提出隔离通过成本而非距离起作用：降低排斥外来者、监测共享礁区和达成规则的成本，有助于确立territorial rights、自治、社区no-take reserves和共享集体记忆；但提高外部融资、支持、替代生计和跨尺度协调的成本，可能限制气候变化超出地方经验后的转型。
+
+标签：经济与社会政策、气候变化与环境、贝类、藻类与海藻、全球/多区域]]></description>
+      <category>经济与社会政策</category>
+      <category>气候变化与环境</category>
+      <category>贝类</category>
+      <category>藻类与海藻</category>
+      <category>全球/多区域</category>
+    </item>
+    <item>
+      <title>Resource Management Efficiency and Economic Value Maximization as an Approach to Sustainable Agricultural and Fisheries Development in Egypt: A Review</title>
+      <link>https://doi.org/10.21608/jassd.2026.541521.1153</link>
+      <guid isPermaLink="false">10.21608/jassd.2026.541521.1153</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Agricultural Sciences and Sustainable Development · 2026-12-03
+
+埃及农业与渔业面临自然资源稀缺、人口密度上升、生产与营销成本攀升、价格波动、政策变化及资源退化与气候变化等挑战，需通过资源分配机制实现资源高效利用与经济价值最大化，并与埃及2030愿景的资源高效利用与可持续增长目标一致。该综述整合作者以往研究，构建了涵盖生产系统资源利用效率、农业与渔业项目经济及投资效率评价、市场与价值链效率分析以及经济政策影响评估的综合框架，指向增长与可持续发展。
+
+标签：经济与社会政策、综述与元分析、非洲海域]]></description>
+      <category>经济与社会政策</category>
+      <category>综述与元分析</category>
+      <category>非洲海域</category>
+    </item>
+    <item>
+      <title>Adaptive control of manipulator sliding mode neural network based on improved fish swarm algorithm</title>
+      <link>https://doi.org/10.1007/s12206-026-1117-9</link>
+      <guid isPermaLink="false">10.1007/s12206-026-1117-9</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Mechanical Science and Technology · 2026-12-03
+
+
+
+标签：综合/其他]]></description>
+      <category>综合/其他</category>
+    </item>
+    <item>
+      <title>Fish Farmers’ Intention to Adopt Herbal Extracts and Probiotics in Aquaculture: The Mediating Role of Attitude</title>
+      <link>https://doi.org/10.54536/ajaas.v5i2.9081</link>
+      <guid isPermaLink="false">10.54536/ajaas.v5i2.9081</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[American Journal of Aquaculture and Animal Science · 2026-12-03
+
+基于300名养殖户（草药提取物与益生菌各150名）的问卷调查和PLS-SEM分析，考察绩效期望、努力期望、社会影响与便利条件通过态度中介对采用意愿的作用。态度对采用意愿的直接预测最强（标准化系数0.368），绩效期望、努力期望和社会影响也直接显著影响意愿，而便利条件与意愿的关系在0.05水平不显著。四条经态度的中介路径均显著，其中前三者为互补中介、便利条件为仅间接中介；模型解释态度33.6%、意愿37.1%的方差，各指标预测误差均低于线性模型基准。结果表明采用策略需整合可信的效益沟通、易懂的操作指导、可信赖的建议与实际协助，以提升养殖户对所选产品的评估。
+
+标签：水产养殖]]></description>
+      <category>水产养殖</category>
+    </item>
+    <item>
+      <title>Long-term changes in water quality upstream and downstream of the Goleniów fish hatchery on the Wiśniówka River, Poland</title>
+      <link>https://doi.org/10.24425/jwld.2026.7878</link>
+      <guid isPermaLink="false">10.24425/jwld.2026.7878</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Water and Land Development · 2026-12-03
+
+基于2005–2013年历史数据与2023年设施现代化改造后2024/2025年度的实测，比较了波兰Wiśniówka河下游Goleniów鱼苗场上下游的水温、pH、电导率、TSS、DO、BOD5、总磷、亚硝态氮、铵态氮、碱度和氯化物等理化指标。20年间该河段水质明显改善，现符合欧盟指令（2006）对鲑科与鲤科鱼类内陆水体要求，并达到Rozporządzenie（2021）I、II类水质标准。当前鱼苗场生产对下游水质无可辨识影响。
+
+标签：加工品质与食品、水产养殖、鲑鳟鱼类]]></description>
+      <category>加工品质与食品</category>
+      <category>水产养殖</category>
+      <category>鲑鳟鱼类</category>
+    </item>
+    <item>
+      <title>Exponential Ergodicity and Regime Shifts in a Piecewise Deterministic Markov Process Model of Coral-Macroalgae under Random Disaster Jumps</title>
+      <link>https://doi.org/10.1137/25m1812373</link>
+      <guid isPermaLink="false">10.1137/25m1812373</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[SIAM Journal on Applied Dynamical Systems · 2026-12-03
+
+构建状态依赖的分段确定性马尔可夫过程（PDMP），将珊瑚–大型藻类确定性竞争与状态驱动的灾害跳跃耦合，显式刻画灾害间隔与冲击强度的状态依赖性。理论上证明Wasserstein度量下平稳分布的存在唯一性及指数收敛，并给出稀有/频繁灾害极限下的不变分布与有限时间、有限跳跃约束下的跨盆地转移概率解析式。数值结果显示中等灾害频率最利于物种共存与生物多样性，高频率显著提高转移概率并最终导致双方灭绝，珊瑚与大型藻类的相对损失强度决定是否发生状态转移；珊瑚生物量峰值方差与变异系数可作为珊瑚恢复力的早期预警指标。
+
+标签：生态与栖息地、藻类与海藻]]></description>
+      <category>生态与栖息地</category>
+      <category>藻类与海藻</category>
+    </item>
+    <item>
+      <title>Reducing antibiotic use in bivalve hatcheries through microencapsulated feed delivery: evidence from Manila clam (Ruditapes philippinarum) seed production</title>
+      <link>https://doi.org/10.1016/j.aquaculture.2026.744765</link>
+      <guid isPermaLink="false">10.1016/j.aquaculture.2026.744765</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Aquaculture · 2026-12-03
+
+
+
+标签：水产养殖、疾病与免疫、贝类]]></description>
+      <category>水产养殖</category>
+      <category>疾病与免疫</category>
+      <category>贝类</category>
+    </item>
+    <item>
+      <title>Distribution patterns of estuarine cryptobenthic fishes in shallow coastal habitats</title>
+      <link>https://doi.org/10.1111/jfb.70751</link>
+      <guid isPermaLink="false">10.1111/jfb.70751</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Fish Biology · 2026-12-03
+
+采用18个鱼类专用自主礁石监测结构（FARMS）调查巴西南部Paranaguá河口复合体岩岸、码头桩柱和红树林三类潮间带与潮下带浅水生境的隐底栖鱼类群落，评估环境梯度对群落分布的影响。鰕虎鱼Bathygobius soporator占全部个体（n=263）的80%，为各生境优势种；丰度以岩岸最高、红树林最低。岩岸群落与较大水深和高溶解氧相关，包含Hypleurochilus fissicornis、Hippocampus reidi及外来种Opsanus beta和Butis koilomatodon；红树林群落则见于有机质丰富、低溶解氧的沉积生境，以Guavina guavina为代表；受保护关注的Lupinoblennius paivai同时出现于码头桩柱和红树林。结果表明浅水河口生境对隐底栖鱼类具有重要价值，环境梯度塑造其群落组成，标准化监测有助于发现受威胁种和外来种。
+
+标签：生态与栖息地]]></description>
+      <category>生态与栖息地</category>
+    </item>
+    <item>
+      <title>Seasonal abundance and spatial distribution of blacktip sharks in southeast Florida</title>
+      <link>https://doi.org/10.3389/fmars.2026.1938996</link>
+      <guid isPermaLink="false">10.3389/fmars.2026.1938996</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Frontiers in Marine Science · 2026-12-03
+
+11年航空调查显示，佛罗里达东南近岸黑边鳍真鲨（Carcharhinus limbatus）越冬聚集峰值从逾12,000尾降至不足1,200尾，峰值出现在2月中旬，与提前一周达峰的水温强相关，水温低于26 °C时数量最多。研究期间冬季均温升高1.2 °C，峰值丰度下降达90%，聚集区向调查样带高纬度段偏移，推测为对升温的响应。作者认为变暖使鲨鱼在到达原南界前即终止南迁，高纬度浑浊水体中鲨鱼增多可能提高与海滩游客负面互动的风险。
+
+标签：生态与栖息地、气候变化与环境、鲨鱼与鳐类]]></description>
+      <category>生态与栖息地</category>
+      <category>气候变化与环境</category>
+      <category>鲨鱼与鳐类</category>
+    </item>
+    <item>
+      <title>A feasibility study of woollen longlines as a plastic-free alternative for industrial-scale kelp cultivation</title>
+      <link>https://doi.org/10.3389/fmars.2026.2000756</link>
+      <guid isPermaLink="false">10.3389/fmars.2026.2000756</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Frontiers in Marine Science · 2026-12-03
+
+在挪威商业海藻养殖场以羊毛长绳（woollen longlines）承载糖海带（Saccharina latissima）和翅藻（Alaria esculenta）的聚酯播种绳卷，监测一个完整养殖季的长绳耐久性与海带产量，并于收获时记录生物量、形态指标及长绳失效机制。结果表明两种海带均可在羊毛长绳上成功养殖，但长绳出现结构劣化，包括完全断裂、局部降解和普遍纤维磨损。研究未与合成长绳作对比，作者认为羊毛作为可生物降解的可持续养殖材料具有潜力，但需进一步优化长绳设计以应对上述技术与机械失效。
+
+标签：捕捞技术与兼捕、藻类与海藻]]></description>
+      <category>捕捞技术与兼捕</category>
+      <category>藻类与海藻</category>
+    </item>
     <item>
       <title>Resistance to environmental disturbances in a sex-changing coral reef fish</title>
       <link>https://doi.org/10.1098/rspb.2026.1863</link>
@@ -27,11 +176,13 @@
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
       <description><![CDATA[Food Production, Processing and Nutrition · 2026-12-02
 
+鱼及鱼制品是PUFAs、维生素、矿物质、生物活性肽和优质蛋白的优质来源，这些成分参与激素与代谢调控、组织修复、炎症调节及骨骼和视力健康维护，并具有抗高血压、抗氧化、抗炎、抗癌和心脏保护等治疗特性。本文综述鱼及水产源宏量与微量营养素的最新研究进展，重点涵盖必需氨基酸、必需脂肪酸、水溶性与脂溶性维生素及必需矿物质，强调其营养、治疗和制药价值，并指出鱼源化合物作为功能食品配料需深入研究。
 
-
-标签：捕捞技术与兼捕、综述与元分析]]></description>
-      <category>捕捞技术与兼捕</category>
+标签：营养与饲料、综述与元分析、捕捞技术与兼捕、全球/多区域]]></description>
+      <category>营养与饲料</category>
       <category>综述与元分析</category>
+      <category>捕捞技术与兼捕</category>
+      <category>全球/多区域</category>
     </item>
     <item>
       <title>Cophylogenetic Structure with Limited Cospeciation in Reef Fish-Trematode Associations from Nha Trang Bay, Vietnam</title>
@@ -110,6 +261,585 @@
 标签：综合/其他、鲈鱼与石斑鱼]]></description>
       <category>综合/其他</category>
       <category>鲈鱼与石斑鱼</category>
+    </item>
+    <item>
+      <title>Go with the flow: applying process mapping to support transparent stakeholder dialogue in Azores fisheries management</title>
+      <link>https://doi.org/10.1007/s40152-026-00535-3</link>
+      <guid isPermaLink="false">10.1007/s40152-026-00535-3</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Maritime Studies · 2026-12-02
+
+以亚速尔群岛小规模渔业及黑斑鲷（blackspot seabream）资源评估为案例，通过个别访谈梳理关键渔业数据收集流程，并用泳道图（swimlane diagram）加以呈现，作为将商业管理中的流程映射（process mapping）引入渔业治理的概念验证。结果显示，该方法能有效刻画较线性、标准化的流程，清晰传达数据如何生成并用于管理；但行政环节繁重、多变且涉及多主体的流程难以用常规泳道图表达，暴露出商业流程映射工具与渔业治理现实之间的概念错配。作者据此提出需进行方法学调适，并给出在渔业管理情境中反思性应用流程映射的实践考量。
+
+标签：经济与社会政策、种群评估与管理]]></description>
+      <category>经济与社会政策</category>
+      <category>种群评估与管理</category>
+    </item>
+    <item>
+      <title>Beyond the Prohibition List: Redirecting Negative Subsidies Into Positive Incentives Could Mitigate Overfishing and Protect Coastal Communities in WTO Fisheries Reform</title>
+      <link>https://doi.org/10.1111/faf.70134</link>
+      <guid isPermaLink="false">10.1111/faf.70134</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fish and Fisheries · 2026-12-02
+
+WTO《渔业补贴协定》关于产能过剩与过度捕捞补贴的谈判因小规模渔民的福利风险而存在争议，且围绕禁止性措施的讨论忽视了可替代的财政工具。基于印度尼西亚小规模渔业共同设计并严格评估的试点项目证据，正向补贴（positive subsidies）可在缓解过度捕捞的同时保护小规模渔业社区。作者主张协定及类似国内改革应区分削减产能与增强产能的工具、为透明且基于证据的正向补贴保留政策空间，并在特殊与差别待遇中承认社区共同设计项目，从而将补贴改革从“禁止”转向“重新定向”，实现公共支持与捕捞努力量脱钩并激励生态系统恢复。
+
+标签：经济与社会政策、种群评估与管理]]></description>
+      <category>经济与社会政策</category>
+      <category>种群评估与管理</category>
+    </item>
+    <item>
+      <title>Digital and AI-Enabled Morphometrics for Smart Fisheries and Fish Conservation: Methods, Environmental Plasticity, Taxonomic Validation and an Evidence-to-Decision Framework</title>
+      <link>https://doi.org/10.3390/smartfish1010005</link>
+      <guid isPermaLink="false">10.3390/smartfish1010005</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Smart Fisheries · 2026-12-02
+
+数字形态计量学正成为智能渔业的核心数据层，但形状数据在保护与管理中常被过度解读。本文综述了淡水、半咸水及海洋鱼类的数字与几何形态计量、自动图像分析和机器学习应用，涵盖图像采集、分析原理、形状变异的环境驱动、分类与种群验证及精准水产养殖的衔接。形态分化反映基因型、个体发育、环境与发育可塑性，本身不能证明遗传分化、生殖隔离或物种级差异；自动化流程虽提升可扩展性，却带来数据泄漏、域偏移和误差未报告的风险。据此提出由标准化采集、定量形状分析、独立验证和决策转化四部分组成的框架，并给出证据等级、决策规则、示例和最低报告标准。
+
+标签：生物学与生理、保护与恢复]]></description>
+      <category>生物学与生理</category>
+      <category>保护与恢复</category>
+    </item>
+    <item>
+      <title>Maritime Insecurity and Its Reported Impacts on Artisanal Fisheries in Selected Communities of Bayelsa State, Nigeria</title>
+      <link>https://doi.org/10.9734/ajfar/2026/v28i121196</link>
+      <guid isPermaLink="false">10.9734/ajfar/2026/v28i121196</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Asian Journal of Fisheries and Aquatic Research · 2026-12-02
+
+对尼日利亚巴耶尔萨州三个社区（Ekewe、Peremabiri、Diobu）的110名手工渔民开展描述性横断面问卷调查，考察海上不安全事件类型、对捕捞活动的影响、心理体验及偏好的缓解措施。受访者以女性（72.7%）和已婚者（71.8%）为主，报告最多的是海盗/海上抢劫（34.5%）和船只或发动机被盗（29.1%）。捕捞活动的主要影响为日渔获量下降（38.2%）和收入损失（25.5%），心理体验以高压力（47.3%）和对安全的焦虑（27.3%）为主。首选的缓解措施为增加安全巡逻（50.9%）和加强社区警务（21.8%），提示人身安全、生产资料保护和生计连续性是该群体关注的重点。
+
+标签：经济与社会政策、非洲海域]]></description>
+      <category>经济与社会政策</category>
+      <category>非洲海域</category>
+    </item>
+    <item>
+      <title>Ecosystem-Based Harvest Strategies in Regional Fisheries Management</title>
+      <link>https://doi.org/10.1111/faf.70125</link>
+      <guid isPermaLink="false">10.1111/faf.70125</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fish and Fisheries · 2026-12-02
+
+对22个有权制定具约束力渔业管理措施的政府间机构，评估了生态系统捕捞策略核心组件的开发与实施状况，包括生态系统状态指标、生态系统过度捕捞的极限与目标参考点、管理策略评价（MSE）对备选生态系统管理程序绩效与权衡的预测，以及引导或触发管理程序的生态系统阈值。整体实施程度有限：仅2个机构较先进，已探索或采用生态系统阈值与管理程序；7个处于起步阶段，主要开发或探索性使用生态系统指标，其中包括全部热带金枪鱼区域渔业管理组织，它们虽协调将生态系统因素纳入管理流程，但尚未形成可操作的生态系统捕捞策略。进展最快机构的做法可为起步阶段组织提供范本，并指出将生态系统因素纳入区域渔业管理的优先事项。
+
+标签：种群评估与管理]]></description>
+      <category>种群评估与管理</category>
+    </item>
+    <item>
+      <title>Operational Speed Indices and Catch Performance of Artisanal Beach Seine Fisheries in Aceh Besar, Indonesia</title>
+      <link>https://doi.org/10.29244/1ygref98</link>
+      <guid isPermaLink="false">10.29244/1ygref98</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Marine Fisheries : Journal of Marine Fisheries Technology and Management · 2026-12-02
+
+在印尼Aceh Besar的Gampong Baro，对15次手工海滩围网作业（标称网长400 m、6–8名渔民，2025年1–2月）计算放网与收网速度指数（标称网长除以各阶段时长）及基于时间的捕捞率。放网速度指数为0.441–0.692 m s⁻¹（均值0.583±0.091），收网速度指数为0.148–0.312 m s⁻¹（0.193±0.048），平均渔获量11.53±10.69 kg（3.0–40.0 kg）。放网速度指数与渔获量和捕捞率均呈显著负相关，收网速度指数与二者均无显著关联；多元对数线性回归仅解释32.4%的渔获量变异且整体不显著。样本量小且未测定环境变量，但结果为小规模沿岸渔业的作业监测与后续控制试验提供了经验基线。
+
+标签：捕捞技术与兼捕、经济与社会政策、东南亚与西太]]></description>
+      <category>捕捞技术与兼捕</category>
+      <category>经济与社会政策</category>
+      <category>东南亚与西太</category>
+    </item>
+    <item>
+      <title>Comparative domain analysis of vertebrate proteomes identifies a conserved core domain signature spanning non-teleost fish, amphibians, and reptiles</title>
+      <link>https://doi.org/10.1093/jeb/voag136</link>
+      <guid isPermaLink="false">10.1093/jeb/voag136</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Evolutionary Biology · 2026-12-02
+
+基于脊椎动物基因组编码的蛋白质组，以Pfam结构域计数重建物种相似性，识别出硬骨鱼、鸟类、哺乳类及一个由非硬骨鱼、两栖类和爬行类组成的异质类群四大聚类。该异质类群（共同祖先可追溯至志留纪）保留了相对保守的结构域组成，结构域获得与丢失速率低于鸟类、哺乳类和辐鳍鱼，且祖先状态重建显示其共有组成主要源于祖先拷贝数的保留而非各谱系独立获得。辐鳍鱼、鸟类和哺乳类的辐射则产生了显著分化的蛋白质组，谱系特异性结构域更替涉及转录、发育、生殖、感觉和代谢等过程。
+
+标签：遗传与基因组]]></description>
+      <category>遗传与基因组</category>
+    </item>
+    <item>
+      <title>Seasonal Variation, Cooking Effects, and Health Risk Assessment of Heavy Metals from Consuming Striped Piggy Fish Caught in the Suez Canal, Egypt</title>
+      <link>https://doi.org/10.21608/ejvs.2026.528411.4002</link>
+      <guid isPermaLink="false">10.21608/ejvs.2026.528411.4002</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Egyptian Journal of Veterinary Sciences · 2026-12-02
+
+对埃及苏伊士运河捕获的条纹猪鱼（Pomadasys stridens）100份样品进行As、Hg、Pb、Cd残留分析，发现Hg（48%）、As（50%）、Pb（6%）、Cd（44%）超标样品比例较高，夏季金属浓度高于冬季。烤制和油炸对金属浓度影响不一：Hg、As、Cd降低而Pb升高，显著性因金属和烹饪方式而异。各金属估计日摄入量（EDI）低于参考值，但Hg的靶标危害商（THQ）达1.53（>1.0），总靶标危害商（TTHQ）为2.327，砷致癌风险超过1×10⁻⁴，提示Hg和As存在潜在健康风险，需在上市前加强管控。
+
+标签：污染与毒理、加工品质与食品、捕捞技术与兼捕、非洲海域]]></description>
+      <category>污染与毒理</category>
+      <category>加工品质与食品</category>
+      <category>捕捞技术与兼捕</category>
+      <category>非洲海域</category>
+    </item>
+    <item>
+      <title>From Aquaculture Moss Waste to Molecularly Imprinted SPE Sorbent: A New Pretreatment Method Enables High-Throughput Batch Determination of Trace 2-Methylisoborneol and Geosmin in Water</title>
+      <link>https://doi.org/10.3390/toxics14121085</link>
+      <guid isPermaLink="false">10.3390/toxics14121085</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Toxics · 2026-12-02
+
+将养殖废弃苔藓经KOH活化制备多孔N掺杂生物炭，并进一步构建装柱兼容的分子印迹固相萃取吸附剂KNBC@MGMIP，用于水中痕量2-甲基异莰醇（2-MIB）和土臭素（GSM）的批量富集。该材料比表面积231.17 m²/g、Langmuir比表面积1277.28 m²/g，对2-MIB和GSM的选择性因子分别为3.88和2.07；与GC-MS联用后两种目标物检出限均为0.25 ng/L、定量限均为1 ng/L。在纯水、湖水和养殖塘水中回收率分别为2-MIB 92.96%–105.66%、GSM 94.61%–104.22%，萃取柱经三次重复使用回收率仍高于94%。该方法实现了养殖副产物资源化与高通量批量前处理，为复杂水体中土霉味物质的痕量测定提供了低耗、可持续的途径。
+
+标签：水产养殖、加工品质与食品]]></description>
+      <category>水产养殖</category>
+      <category>加工品质与食品</category>
+    </item>
+    <item>
+      <title>Multiscale Associations Between Coastal Land-Based Aquaculture Intensive Transitions and Adjacent Water Quality in Zhangzhou, China</title>
+      <link>https://doi.org/10.3390/jmse14232301</link>
+      <guid isPermaLink="false">10.3390/jmse14232301</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Marine Science and Engineering · 2026-12-02
+
+2017—2025年漳州沿岸陆基养殖总面积增长10.12%，粗放型占比下降13.76个百分点，半集约化和集约化面积分别增长69.49%和109.87%。研究将养殖指标与现场观测及Sentinel-2反演的NDCI、浊度代理TUR、Chl-a和悬浮颗粒物（SPM）在监测站及1 km、5 km网格尺度上做Spearman相关、置换检验、空间回归和距离梯度分析。单年分析中设施化养殖比例较高的网格NDCI和TUR一般较低；背景校正后的年际分析显示，持续养殖区内的原位升级和类型转换与两个网格尺度的NDCI变化正相关（ρ=0.27–0.28），与反演Chl-a呈类似关联；5 km尺度上养殖密度变化与SPM估计变化呈负相关（标准化系数−0.197，FDR校正q=0.058）。纳入全部四项卫星指标校正后q均大于0.05，作者将上述格局视为探索性；NDCI变化中位数由养殖区1 km内的0.0049升至3–5 km的0.0378，不支持简单的近场梯度，现场观测仅在15对空间匹配站位的原始分析中有1项通过FDR校正。结论认为沿岸养殖治理需同时关注总面积扩张、系统构成和转型路径。
+
+标签：水产养殖、加工品质与食品、中国近海与内陆]]></description>
+      <category>水产养殖</category>
+      <category>加工品质与食品</category>
+      <category>中国近海与内陆</category>
+    </item>
+    <item>
+      <title>Rethinking aquaculture eco-intensification: A critical synthesis of strategy-specific environmental outcomes and mechanistic tradeoffs</title>
+      <link>https://doi.org/10.1080/10643389.2026.2772488</link>
+      <guid isPermaLink="false">10.1080/10643389.2026.2772488</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Critical Reviews in Environmental Science and Technology · 2026-12-02
+
+
+
+标签：水产养殖、经济与社会政策、综述与元分析]]></description>
+      <category>水产养殖</category>
+      <category>经济与社会政策</category>
+      <category>综述与元分析</category>
+    </item>
+    <item>
+      <title>Underwater robotic navigation for offshore aquaculture net-cage inspection: advances, challenges, and future directions in localization, planning, and autonomous operation</title>
+      <link>https://doi.org/10.3389/fmars.2026.1967709</link>
+      <guid isPermaLink="false">10.3389/fmars.2026.1967709</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Frontiers in Marine Science · 2026-12-02
+
+离岸网箱结构密集、柔性网衣变形、系泊部件移动、鱼群活动及风浪流扰动会削弱感知与定位参考，增加近结构导航风险。综述从传感、平台、定位、规划、控制与系统运行全任务链评估ROV、AUV及水面—水下协同平台在网箱巡检中的导航进展，重点涉及惯性/航位推算、声学定位与测距、视觉与声呐结构相对定位、多传感器状态估计、覆盖规划、任务分配、动态避障、轨迹跟踪及规划—导航—控制闭环集成。文献中反复出现绝对定位精度与结构相对感知、传感器冗余与观测质量感知融合、最短路径与信息有效覆盖、自主性提升与可恢复人监督运行之间的权衡；可靠巡检需持续状态传播、间歇外部校正、局部结构约束、不确定性感知融合与任务导向规划，并显式管理感知退化和系统故障。主要空白包括可变形结构附近鲁棒导航、受控实验向开放养殖海况迁移、跨模块集成及长时验证。
+
+标签：水产养殖、加工品质与食品]]></description>
+      <category>水产养殖</category>
+      <category>加工品质与食品</category>
+    </item>
+    <item>
+      <title>Environmental microecological analysis of aquaculture areas in Tarawa, Kiribati</title>
+      <link>https://doi.org/10.7717/peerj.22006</link>
+      <guid isPermaLink="false">10.7717/peerj.22006</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[PeerJ · 2026-12-02
+
+基里巴斯塔拉瓦养殖区水样与沉积物样品的细菌群落结构分析显示，共检出65门、134纲、387科细菌；水样中优势门为 Proteobacteria、Bacteroidota 和 Cyanobacteria，沉积物中为 Proteobacteria、Bacteroidota 和 Actinobacteria，优势科均包括 Rhodobacteraceae 和 Chromatiaceae。Alpha 多样性在各区域水样与沉积物间差异显著，PCoA 与聚类分析表明水源水与沟渠水样聚为一类、大塘水样独立，沟渠沉积物与小塘和大塘沉积物明显分离，而大塘与小塘沉积物细菌群落密切关联。LEfSe 分析在四组水样间检出39个差异显著分类单元、三组沉积物间检出26个，水样和沉积物前20个科水平类群中分别有77对和123对显著相关组合（相关系数达0.62）。结果表明该养殖区微生态环境良好、有益菌丰度高，可为健康养殖提供支撑，并为后续微生物监测提供基线数据。
+
+标签：水产养殖、疾病与免疫]]></description>
+      <category>水产养殖</category>
+      <category>疾病与免疫</category>
+    </item>
+    <item>
+      <title>Culture Optimization and Preservation Strategies of the Harpacticoid Copepod Tigriopus fulvus: Implications for a Sustainable Aquaculture</title>
+      <link>https://doi.org/10.3390/aquacj6040066</link>
+      <guid isPermaLink="false">10.3390/aquacj6040066</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Aquaculture Journal · 2026-12-02
+
+以褶皱臂尾水蚤（*Tigriopus fulvus*）为对象，在20与28 ℃下投喂*Isochrysis galbana*和*Rhodomonas baltica*，测定发育时间、无节幼体产量、存活率与性比，并比较活体与冷冻微藻饵料效果及完全干燥、90/120 PSU高盐暴露后的存活。28 ℃下无节幼体产量升高、发育时间缩短近40%，但存活率下降，性比仍偏雌；冷冻*I. galbana*在前三周可维持与活饵相当的种群密度。完全干燥后复水无法恢复，120 PSU两周内全部死亡，而90 PSU下雌体大部分存活且三周后无节幼体产量为各处理最高（含30 PSU对照）。培养表现受温度、投喂策略与盐度调控，产量与存活之间存在权衡。
+
+标签：加工品质与食品、水产养殖、水母与浮游动物]]></description>
+      <category>加工品质与食品</category>
+      <category>水产养殖</category>
+      <category>水母与浮游动物</category>
+    </item>
+    <item>
+      <title>Bioelectrochemically enhanced purification of SMX-laden aquaculture wastewater in VFCW-MEC: Performance comparison, microbial community characteristics, and functional prediction</title>
+      <link>https://doi.org/10.1016/j.psep.2026.109993</link>
+      <guid isPermaLink="false">10.1016/j.psep.2026.109993</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Process Safety and Environmental Protection · 2026-12-02
+
+
+
+标签：水产养殖、污染与毒理]]></description>
+      <category>水产养殖</category>
+      <category>污染与毒理</category>
+    </item>
+    <item>
+      <title>Bycatch data provide long-term inferences into key ecological processes for anadromous salmonids in wilderness streams</title>
+      <link>https://doi.org/10.1002/ecs2.70841</link>
+      <guid isPermaLink="false">10.1002/ecs2.70841</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Ecosphere · 2026-12-02
+
+利用数十年副渔获（bycatch）数据，分析溯河鲑科鱼类所在溪流鱼类群落结构的时间动态，发现群落兼具动态平衡与方向性变化，变化主要由鲤形目（cypriniform）鱼类减少驱动。>15°C天数显著预测鲤形目和steelhead trout，森林覆盖率预测鲤形目，回归成鱼数预测steelhead；流域尺度上溪流大小与海拔关联鲑科、杜父鱼（sculpin）与鲤形目之间的梯度。Chinook salmon与杜父鱼呈强负周期关系，层级模型显示成体Chinook丰度和杜父鱼丰度共同控制幼体Chinook丰度，表明群落受生物与非生物、局地与区域过程共同塑造。
+
+标签：捕捞技术与兼捕、鲑鳟鱼类、淡水与湖泊河流]]></description>
+      <category>捕捞技术与兼捕</category>
+      <category>鲑鳟鱼类</category>
+      <category>淡水与湖泊河流</category>
+    </item>
+    <item>
+      <title>The Inverted Carbon Profile of Leisure-Catered Commercial Fish Use: Supply-Chain Evidence From China</title>
+      <link>https://doi.org/10.1111/faf.70135</link>
+      <guid isPermaLink="false">10.1111/faf.70135</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fish and Fisheries · 2026-12-02
+
+基于环境扩展投入产出分析，测算中国休闲渔业统计口径下休闲垂钓服务、观赏鱼产业及相关市场产业2018–2021年供应链温室气体足迹，并与商业捕捞、商业水产养殖及非渔业部门比较。年足迹（总产值口径）为10–13 Mt CO₂-eq，其中休闲垂钓占72%–78%；按模型核算约93%为间接排放（考虑池塘排放上限后降至68%–83%），主要来自电力热力、制造和采矿，而商业渔业基于清单的直接排放占比为52%。该休闲商业鱼类利用的碳剖面与商业渔业相反，足迹约为商业渔业的5%–7%，排放强度0.21–0.40 kg CO₂-eq/USD，低于24个行业未加权均值，2019–2020年变化主要由活动规模驱动；减排杠杆主要在上游而非现场作业。
+
+标签：综合/其他、中国近海与内陆]]></description>
+      <category>综合/其他</category>
+      <category>中国近海与内陆</category>
+    </item>
+    <item>
+      <title>Regional contrasts in the response of cryptobenthic reef fishes to habitat complexity in the Eastern Tropical Pacific</title>
+      <link>https://doi.org/10.1007/s10750-026-06473-9</link>
+      <guid isPermaLink="false">10.1007/s10750-026-06473-9</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Hydrobiologia · 2026-12-02
+
+
+
+标签：生态与栖息地]]></description>
+      <category>生态与栖息地</category>
+    </item>
+    <item>
+      <title>Seeing (Bright) Spots: Factors Related to Unexpected Walleye Success in Inland Lakes</title>
+      <link>https://doi.org/10.1111/faf.70126</link>
+      <guid isPermaLink="false">10.1111/faf.70126</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fish and Fisheries · 2026-12-02
+
+基于美国明尼苏达与威斯康星1764个湖泊、11544次渔业调查数据，以广义加性混合模型拟合玻璃梭鲈（Walleye）单位努力渔获量，按湖泊随机效应将其种群划分为优于预期（bright spot）、符合预期与低于预期（dark spot）三类。水体透明度、湖泊面积与生长度日可解释43%（明尼苏达）和73%（威斯康星）的丰度变异；放养实践与流域土地利用同bright spot相关，但两州效应方向相反。管理者调查显示，bright spot湖泊伴随较低的黑鲈丰度与较少的管理的太阳鱼科物种，dark spot则相反，且威斯康星州各湖类间差异较明尼苏达更明显，反映管理优先级与环境梯度的州际差异。
+
+标签：综合/其他、淡水与湖泊河流]]></description>
+      <category>综合/其他</category>
+      <category>淡水与湖泊河流</category>
+    </item>
+    <item>
+      <title>Issue Information</title>
+      <link>https://doi.org/10.1111/fog.70094</link>
+      <guid isPermaLink="false">10.1111/fog.70094</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fisheries Oceanography · 2026-12-02
+
+No abstract is available for this article.
+
+标签：综合/其他]]></description>
+      <category>综合/其他</category>
+    </item>
+    <item>
+      <title>Computational screening identifies ferulic acid as an estrogen-related receptor modulator promoting ovarian development in Chinese mitten crab (Eriocheir sinensis)</title>
+      <link>https://doi.org/10.1016/j.aquaculture.2026.744764</link>
+      <guid isPermaLink="false">10.1016/j.aquaculture.2026.744764</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Aquaculture · 2026-12-02
+
+
+
+标签：综合/其他、蟹类、中国近海与内陆]]></description>
+      <category>综合/其他</category>
+      <category>蟹类</category>
+      <category>中国近海与内陆</category>
+    </item>
+    <item>
+      <title>Diacetyl- α -melanocyte-stimulating hormone affected the coloration and expression of related genes in ex vivo caudal-fin chromatophores of Mozambique tilapia Oreochromis mossambicus</title>
+      <link>https://doi.org/10.1111/jfb.70753</link>
+      <guid isPermaLink="false">10.1111/jfb.70753</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Fish Biology · 2026-12-02
+
+100 nM 双乙酰-α-促黑素细胞激素（diacetyl-α-MSH）处理离体莫桑比克罗非鱼尾鳍外植体2 h，可使色素分散比升至接近新鲜组织水平，并同时提高相对黑色素含量、细胞内cAMP及mitf、sox10、dct、tyrosinase转录水平；0–8 h时程中色素分散、黑色素与cAMP均在2 h达峰后回落，而表观酪氨酸酶活性无严格剂量依赖且各时间点与0 h无显著差异。上述指标在100 nM下的同步升高提示diacetyl-α-MSH与黑色素生成相关反应相关，但因未检测受体与下游信号，尚不能确立因果通路。
+
+标签：生物学与生理、罗非鱼类、非洲海域]]></description>
+      <category>生物学与生理</category>
+      <category>罗非鱼类</category>
+      <category>非洲海域</category>
+    </item>
+    <item>
+      <title>Effects of House Cricket Meal on Growth and the Expression of Genes Associated with Apoptosis in the Pantano Cichlid (Cincelichthys pearsei)</title>
+      <link>https://doi.org/10.3390/fishes11120714</link>
+      <guid isPermaLink="false">10.3390/fishes11120714</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+以225尾初始体长1.8±0.2 cm、体重1.46±0.11 g的Pantano慈鲷（Cincelichthys pearsei）幼鱼为对象，用家蟋蟀粉（HCM）替代鱼粉（FM）0%、25%、50%、75%、100%配成5种饲料投喂45 d，评估生长及凋亡相关基因表达。25% HCM组绝对增重（AWG）、特定生长率（SGR）、蛋白质效率比（PER）和饲料效率（FE）最高，饲料系数（FCR）最低。
+
+标签：综合/其他]]></description>
+      <category>综合/其他</category>
+    </item>
+    <item>
+      <title>Genetic Diversity and Geographic Patterns of Gobio and Their Gyrodactylus Parasites in the Austrian and Croatian Danube Drainage</title>
+      <link>https://doi.org/10.3390/fishes11120712</link>
+      <guid isPermaLink="false">10.3390/fishes11120712</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+基于线粒体COI序列分析奥地利与克罗地亚多瑙河流域Gobio种群的遗传多样性，并基于核糖体ITS2序列评估其Gyrodactylus寄生虫多样性。在克罗地亚Sava河流域发现一个此前未识别的Gobio线粒体谱系，同时揭示Gyrodactylus内部存在显著的遗传多样性。宿主表现出明显的谱系地理结构，而寄生虫谱系的地理一致性有限，提示宿主关联程度差异及潜在宿主转换塑造了更复杂的进化历史。
+
+标签：遗传与基因组、疾病与免疫、淡水与湖泊河流]]></description>
+      <category>遗传与基因组</category>
+      <category>疾病与免疫</category>
+      <category>淡水与湖泊河流</category>
+    </item>
+    <item>
+      <title>Effects of Three Probiotic-Fermented Chinese Herbs on Growth Performance, Intestinal Health, and Immune Function of Macrobrachium rosenbergii</title>
+      <link>https://doi.org/10.3390/fishes11120713</link>
+      <guid isPermaLink="false">10.3390/fishes11120713</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+以2%添加量将三种由枯草芽孢杆菌、植物乳杆菌、鼠李糖乳杆菌和凝结芽孢杆菌发酵不同中草药组合（含香蒲、菊芋、贯叶连翘、黄芪、蒲公英）的发酵中草药添加剂（FHAs）拌入基础饲料，投喂初始体重6.92±0.72 g的罗氏沼虾8周，并以基础饲料组为对照。所有FHAs在体外均表现较强自由基清除活性，但不同检测方法间效力存在差异；体内各FHA组存活率均高于对照组。
+
+标签：疾病与免疫、水产养殖、虾类、中国近海与内陆]]></description>
+      <category>疾病与免疫</category>
+      <category>水产养殖</category>
+      <category>虾类</category>
+      <category>中国近海与内陆</category>
+    </item>
+    <item>
+      <title>Transcriptomic and Histological Analysis of Brain Apoptosis and the PI3K/Akt Signaling Pathway in Crowding-Stressed Pearl Gentian Grouper (♀Epinephelus fuscoguttatus × ♂Epinephelus lanceolatus)</title>
+      <link>https://doi.org/10.3390/fishes11120716</link>
+      <guid isPermaLink="false">10.3390/fishes11120716</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+高密度养殖引发珍珠龙胆石斑鱼脑组织氧化应激，抗氧化能力显著受抑，伴随严重脂质过氧化和Caspase-3活性上调。脑转录组分析鉴定出2183个差异表达基因，GO与KEGG分析显示拥挤胁迫主要扰动膜/跨膜转运及神经内分泌信号通路。转录组、组织学与Caspase-3活性联合分析提示PI3K/Akt信号通路可能参与拥挤胁迫下的凋亡响应，尚需功能验证。
+
+标签：水产养殖、遗传与基因组、生物学与生理、鲈鱼与石斑鱼]]></description>
+      <category>水产养殖</category>
+      <category>遗传与基因组</category>
+      <category>生物学与生理</category>
+      <category>鲈鱼与石斑鱼</category>
+    </item>
+    <item>
+      <title>Advances in Fish Monitoring: Sensing Technologies, Quantitative Analysis, and an Integrated Framework</title>
+      <link>https://doi.org/10.3390/fishes11120710</link>
+      <guid isPermaLink="false">10.3390/fishes11120710</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+该综述比较了光学成像、水声学探测、电子标记和多模态观测在自然水体与养殖系统中的鱼类监测应用，重点涉及物种识别、丰度与空间分布估计、体型与生物量估计及活动分析，并关注观测覆盖、统计单元、校准与验证。这些技术在时空覆盖、目标识别和测量能力上互补但不可互换。为将异构传感器记录与定量监测结果衔接，提出由感知、分析、量化与解释构成的四层框架，强调抽样设计、测量不确定性和指标转换对监测可靠性的影响；未来需优先推进代表性抽样、跨技术验证、不确定性评估和标准化指标，以提高跨物种、跨环境和跨观测时段的可比性。
+
+标签：水产养殖]]></description>
+      <category>水产养殖</category>
+    </item>
+    <item>
+      <title>Occurrence and Population Characteristics of Barbus balcanicus in Sava and Drava Basin Streams of Papuk Mountain, Croatia</title>
+      <link>https://doi.org/10.3390/fishes11120711</link>
+      <guid isPermaLink="false">10.3390/fishes11120711</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+2023年7月在Papuk山Sava与Drava流域16条溪流的25个样点以单趟电捕采样，共记录495尾，B. balcanicus出现于20个样点。线性混合效应模型未检出两流域间体长、体重及Fulton条件因子的显著差异；PERMANOVA亦未发现估计年龄组组成的流域间差异，但多变量离散度异质性显著，表明样点间变异程度不同。两流域中估计0+年龄组均约占采样个体的一半，体长-体重关系呈轻度负异速生长（b=2.904，95% CI：2.832–2.977），样点间较大变异显示局域尺度异质性对种群变异性贡献显著。
+
+标签：生物学与生理、淡水与湖泊河流]]></description>
+      <category>生物学与生理</category>
+      <category>淡水与湖泊河流</category>
+    </item>
+    <item>
+      <title>Rutilus spercheiensis, a New Species of Endemic Roach (Actinopterygii, Leuciscidae) from Greece</title>
+      <link>https://doi.org/10.3390/fishes11120715</link>
+      <guid isPermaLink="false">10.3390/fishes11120715</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+描述希腊Spercheios河特有新种Rutilus spercheiensis，其分布局限于下游约60 km²的流域和三角洲。形态上以钝圆头吻、亚端位斜口、均匀凸起的背廓（大个体具弱颈峰）及适度分叉且叶端圆钝的尾鳍区别于近缘种R. ylikiensis，PCA显示三种Rutilus形态分化清晰。基于1140 bp线粒体cyt b（含227条序列）的系统发育分析支持其与R. ylikiensis互为姐妹种并构成强支持的单系群，27尾样本中仅检出1个种特异单倍型，与R. ylikiensis的平均线粒体分歧很低（0.66%），符合Rutilus已知的线粒体—核基因不一致现象，且与基因组分化证据不矛盾。鉴于栖息地破碎化、取水等人类压力持续，该种亟需保护评估。
+
+标签：遗传与基因组]]></description>
+      <category>遗传与基因组</category>
+    </item>
+    <item>
+      <title>Contrasting Environmental Associations of Model-Derived Age-Group Indicators for Atlantic Bigeye Tuna</title>
+      <link>https://doi.org/10.3390/fishes11120708</link>
+      <guid isPermaLink="false">10.3390/fishes11120708</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+基于渔获重量总和提出一种粗略估算年龄结构的探索性方法，并应用于2016年9月至2018年3月13艘延绳钓船的5719次作业。利用大西洋大眼金枪鱼（Thunnus obesus）的耳石生长方程、体长变异核函数及体长–体重关系，推算各年龄的入箱概率与期望重量贡献，再结合月度年龄权重与记录箱重估算粗年龄组份额及以鱼当量表示的CPUE。在5661次环境数据完整的作业中，分析了0–（摘要截断）年龄组指标与环境因子的关联。
+
+标签：捕捞技术与兼捕、金枪鱼与鲭类]]></description>
+      <category>捕捞技术与兼捕</category>
+      <category>金枪鱼与鲭类</category>
+    </item>
+    <item>
+      <title>Effects of Dietary Zn Supplementation on the Growth Performance, Liver Glycolipid Metabolism, Intestinal Inflammatory Response and Intestinal Barrier Function of Juvenile Golden Pompano (Trachinotus ovatus) Fed High-Carbohydrate Diets</title>
+      <link>https://doi.org/10.3390/fishes11120707</link>
+      <guid isPermaLink="false">10.3390/fishes11120707</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+高碳水化合物饲料通常导致鱼类生长下降、饲料系数升高及抗病力减弱；为探究锌的干预作用，以卵形鲳鲹幼鱼进行8周投喂试验，设置正常/高碳水与适宜/高锌水平组合的4个处理组。结果显示，与正常碳水+适宜锌组相比，其余三组的末体重（FBW）、增重率（WG）和特定生长率（SGR）均显著降低。
+
+标签：营养与饲料、水产养殖、生物学与生理、鲹科与军曹鱼]]></description>
+      <category>营养与饲料</category>
+      <category>水产养殖</category>
+      <category>生物学与生理</category>
+      <category>鲹科与军曹鱼</category>
+    </item>
+    <item>
+      <title>Physics-Guided Advection-Diffusion-Reaction Model for the Environmental Dynamics of Bigeye Tuna in the Eastern Pacific</title>
+      <link>https://doi.org/10.3390/fishes11120709</link>
+      <guid isPermaLink="false">10.3390/fishes11120709</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+构建物理引导的平流—扩散—反应（PhyG-ADR）模型，以偏微分方程刻画东太平洋大眼金枪鱼相对丰度场 C(x,y,t)，平流项表示大尺度移动、扩散项表示混合与亚中尺度离散、反应项实现环境依赖增长与密度限制，并用海表温度、混合层深度、溶解氧和海洋热含量构建非线性栖息地选择函数。基于1994—2012年19年月度CPUE指数，采用贝叶斯框架与MCMC估计后验参数分布。后验分析表明栖息地选择主导空间聚集形成，气候驱动的平流在ENSO相关的年际变动中起关键作用，且参数不确定性被显式量化。
+
+标签：气候变化与环境、生态与栖息地、金枪鱼与鲭类、全球/多区域]]></description>
+      <category>气候变化与环境</category>
+      <category>生态与栖息地</category>
+      <category>金枪鱼与鲭类</category>
+      <category>全球/多区域</category>
+    </item>
+    <item>
+      <title>AIS-Derived Fishing Effort, CPUE Standardisation, and Environmental Drivers in the Korean Common Squid (Todarodes pacificus) Jigging Fishery</title>
+      <link>https://doi.org/10.3390/fishes11120704</link>
+      <guid isPermaLink="false">10.3390/fishes11120704</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+基于AIS轨迹、上岸记录与环境协变量，分析韩国太平洋褶柔鱼（Todarodes pacificus）钓渔业努力量及CPUE标准化。按捕捞时间比例分配渔获会使单航次CPUE恒定；航次级GAM标准化结合时间、空间与船舶分块交叉验证显示，AIS努力量2019年达峰后下降，主要因单船活跃月份减少及2021年后作业船数减少。航级CPUE呈季节与位置变化、冷水区较高，但采样区内预测能力有限（交叉验证R² 0.12–0.36），未采样区为负，且CPUE时间下降对船间差异不稳健；这些仅为船队观测CPUE的关联，不能解读为资源量变化。
+
+标签：捕捞技术与兼捕、气候变化与环境、种群评估与管理、头足类]]></description>
+      <category>捕捞技术与兼捕</category>
+      <category>气候变化与环境</category>
+      <category>种群评估与管理</category>
+      <category>头足类</category>
+    </item>
+    <item>
+      <title>Otolith Fluctuating Asymmetry in Rastrelliger kanagurta in Relation to Environmental Variation: A Case Study in the Spermonde Archipelago, Indonesia</title>
+      <link>https://doi.org/10.3390/fishes11120705</link>
+      <guid isPermaLink="false">10.3390/fishes11120705</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+对印尼Spermonde群岛的印度鲭（Rastrelliger kanagurta）矢耳石7项形态指标（长、宽、面积、周长、重量、椭圆率、长宽比）进行波动不对称性（FA）量化，并与同域环境参数关联分析。耳石FA处于低至中等水平（3.13–27.54），以椭圆率（26.90）和长宽比（27.54）最高；体长效应较弱（R²=0.000–0.031），FA在180–200 mm TL出现小幅峰值，最大体长组FA下降，但体长组间差异显著。
+
+标签：水产养殖、东南亚与西太]]></description>
+      <category>水产养殖</category>
+      <category>东南亚与西太</category>
+    </item>
+    <item>
+      <title>Subchronic Zithromycin Exposure Induces Gill Toxicity in Zebrafish: Histopathological Alterations, Oxidative Stress, Apoptosis, Inflammatory Response, and Ion Transport Dysregulation</title>
+      <link>https://doi.org/10.3390/fishes11120706</link>
+      <guid isPermaLink="false">10.3390/fishes11120706</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+0.2、2、20 mg/L 阿奇霉素（AZM）暴露成年斑马鱼28天，鳃组织出现浓度依赖性层片水肿、上皮增生和毛细血管扩张。ROS过量积累伴 Nrf2-Keap1 通路抑制及抗氧化酶活性下降，8-OHdG 显著升高；bax/bcl-2 比值与 caspase-3 转录受抑，NF-κB 信号及 NLRP3 炎症小体功能受损。Na+/K+-ATPase 与 Ca2+-ATPase 活性升高，而 ncc、nhe3b、ecac、slc26a4 等顶膜离子转运体转录下调，构成代偿网络以缓解鳃细胞内 Na+/Ca2+ 超载。结果表明长期 AZM 暴露破坏斑马鱼鳃结构完整性与多层次生理稳态。
+
+标签：污染与毒理、疾病与免疫、经济与社会政策]]></description>
+      <category>污染与毒理</category>
+      <category>疾病与免疫</category>
+      <category>经济与社会政策</category>
+    </item>
+    <item>
+      <title>Dietary Fulvic Acid Alters the Hepatopancreatic Metabolite Profile of Schizothorax wangchiachii as Revealed by GC-MS-Based Metabolomics</title>
+      <link>https://doi.org/10.3390/fishes11120702</link>
+      <guid isPermaLink="false">10.3390/fishes11120702</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+以GC–MS非靶向代谢组学分析饲料中添加黄腐酸（FA）对裂腹鱼（Schizothorax wangchiachii）肝胰代谢的影响；剂量筛选试验（0–1.6% FA）显示1.2%添加组增重率最高，120天主试验中1.2% FA组增重率（505.20 ± 88.90%）显著高于对照组（293.70 ± 58.40%，p = 0.026）。肝胰共检测到217种代谢物，其中63种在组间差异显著（VIP > 1，p…）。
+
+标签：营养与饲料、遗传与基因组、鲤科鱼类]]></description>
+      <category>营养与饲料</category>
+      <category>遗传与基因组</category>
+      <category>鲤科鱼类</category>
+    </item>
+    <item>
+      <title>Research on the Coordination and Operational Mechanism of Artificial Intelligence and Fishery Economy Quality</title>
+      <link>https://doi.org/10.3390/fishes11120703</link>
+      <guid isPermaLink="false">10.3390/fishes11120703</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+基于2010—2023年中国渔业经济数据，采用耦合协调模型测度人工智能与渔业经济质量的协调水平，并用标准差椭圆和Moran's I指数揭示其动态演化与空间自相关特征。协调度呈波浪式上升且区域差异显著，重心由西北向东南移动，全局Moran's I波动上升、空间集聚增强，局部以高—高和低—低集聚为主。面板数据与门槛效应模型显示，数字经济影响二者协调的过程存在明显区域异质性，绿色金融具有门槛效应。
+
+标签：加工品质与食品]]></description>
+      <category>加工品质与食品</category>
+    </item>
+    <item>
+      <title>Carbon Source-Sink Characteristics and Carbon Migration Chain in a Pond Culture System of the Chinese Mitten Crab (Eriocheir sinensis)</title>
+      <link>https://doi.org/10.3390/fishes11120701</link>
+      <guid isPermaLink="false">10.3390/fishes11120701</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-02
+
+中华绒螯蟹（Eriocheir sinensis）池塘养殖全周期碳收支框架同步监测了碳输入、输出、水—气温室气体通量、沉积物碳储量及颗粒沉降。外源碳输入达2904.6 ± 77.4 kg C ha⁻¹，塘界碳输出为1785.8 ± 30.1 kg C ha⁻¹，0–10 cm表层沉积物有机碳（SOC）净增1375.8 ± 121.4 kg C ha⁻¹，CO₂与CH₄排放碳损失合计600.5 kg C ha⁻¹。成蟹养殖期表层沉积物SOC呈季节性增加，饲料源碳输入、沉积物有机质积累与夏季CH₄排放是塑造池塘碳收支的关键驱动因子；据此提出提高饲料碳利用效率、优化水生植物与沉积物管理、调控池塘氧化还原条件及限制尾水碳输出等增汇减排策略。
+
+标签：水产养殖、生态与栖息地、种群评估与管理、蟹类、中国近海与内陆]]></description>
+      <category>水产养殖</category>
+      <category>生态与栖息地</category>
+      <category>种群评估与管理</category>
+      <category>蟹类</category>
+      <category>中国近海与内陆</category>
+    </item>
+    <item>
+      <title>Inshore spatiotemporal distributions and demographic patterns of flapper skate Dipturus intermedius around the Shetland Islands</title>
+      <link>https://doi.org/10.3354/meps15388</link>
+      <guid isPermaLink="false">10.3354/meps15388</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Marine Ecology Progress Series · 2026-12-02
+
+对设得兰群岛周边极危的中间长吻鳐（Dipturus intermedius）开展近岸时空分布与种群结构调查，基于采集数据刻画其分布格局与群体组成。结果显示其近岸分布存在明显的时空变化，种群结构呈现特定的人口统计学特征，为该极危物种的状况评估与保护措施制定提供基础依据。
+
+标签：综合/其他、鲨鱼与鳐类]]></description>
+      <category>综合/其他</category>
+      <category>鲨鱼与鳐类</category>
+    </item>
+    <item>
+      <title>Development of a zooplankton-based food-web index and its comparison with a water quality response index in a brackish lake</title>
+      <link>https://doi.org/10.3389/fmars.2026.2021491</link>
+      <guid isPermaLink="false">10.3389/fmars.2026.2021491</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Frontiers in Marine Science · 2026-12-02
+
+基于浮游动物体型-生物量分布构建食物网指数（FWI），量化其向高营养级高效传递能量的潜力，避免依赖非生物参照点；同时按传统完整性思路构建水质响应指数（WQI）作对比，并在韩国代表性半咸水湖Saemangeum湖应用。两指数一致处均能捕捉扰动与指示种信号，分歧处FWI识别出富营养条件下仍保持高效能量传递潜力的群落，以及低富营养化但食物网结构差的群落。结果表明两指数反映不同视角，仅以水质为中心无法判断同一群落的食物网功能，以群落功能为基础的评估框架更适用于环境多变系统。
+
+标签：生态与栖息地、加工品质与食品、淡水与湖泊河流]]></description>
+      <category>生态与栖息地</category>
+      <category>加工品质与食品</category>
+      <category>淡水与湖泊河流</category>
+    </item>
+    <item>
+      <title>Ammonium-nitrogen promotes the growth and can enhance the toxicity of US Atlantic Coast isolates of the obligate mixotroph Dinophysis acuminata</title>
+      <link>https://doi.org/10.3389/fmars.2026.1975652</link>
+      <guid isPermaLink="false">10.3389/fmars.2026.1975652</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Frontiers in Marine Science · 2026-12-02
+
+以美国大西洋沿岸4株鳍藻（*Dinophysis acuminata*，NY、MA、VA分离株）为对象，分别及联合设置饵料纤毛虫 *Mesodinium rubrum* 密度与铵氮浓度，检验二者对生长率和胞内毒素配额的影响。单加 *M. rubrum* 或铵氮均显著提高各株生长（p<0.05），加铵培养细胞密度达对照的2–4倍；二者联合在8组实验中7组生物量显著高于单独处理。胞内毒素（okadaic acid、dinophysistoxin-1、pectenotoxin-2）响应较弱且具株特异性，仅两株NY株在加铵时毒素配额显著升高，以DANY2最稳定。结果表明铵氮可促进该区域 *D. acuminata* 生长，并可能提升部分株系毒性，提示氮过量负荷与铵氮升高有利于其赤潮发展。
+
+标签：污染与毒理、种群评估与管理、生态与栖息地]]></description>
+      <category>污染与毒理</category>
+      <category>种群评估与管理</category>
+      <category>生态与栖息地</category>
+    </item>
+    <item>
+      <title>Heat stress and hydrodynamic exchange shape wasting disease severity in seagrass meadows</title>
+      <link>https://doi.org/10.3389/fmars.2026.2020553</link>
+      <guid isPermaLink="false">10.3389/fmars.2026.2020553</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Frontiers in Marine Science · 2026-12-02
+
+在Zostera marina分布南限附近的中大西洋沿岸潟湖18个站点（>40 km²）同步开展影像与qPCR调查，发现wasting disease普遍存在（96%植株有病灶、L. zosterae全区域确认），但病灶严重度空间不均，随累积热胁迫、日均最高温和水体滞留时间增加而升高。一个近入海口草场的滞留时间约短50%、病害严重度低62%，提示高水交换区可能构成部分病害refugia。叶片面积增大与病灶严重度呈非显著负相关。结果表明热胁迫与水文交换共同塑造海草病害严重度的景观格局。
+
+标签：疾病与免疫、生态与栖息地、气候变化与环境]]></description>
+      <category>疾病与免疫</category>
+      <category>生态与栖息地</category>
+      <category>气候变化与环境</category>
+    </item>
+    <item>
+      <title>Beyond borders and basins: a twelve-year update on Balkan freshwater fish biogeography</title>
+      <link>https://doi.org/10.1007/s10750-026-06369-8</link>
+      <guid isPermaLink="false">10.1007/s10750-026-06369-8</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Hydrobiologia · 2026-12-02
+
+
+
+标签：综合/其他、淡水与湖泊河流]]></description>
+      <category>综合/其他</category>
+      <category>淡水与湖泊河流</category>
     </item>
     <item>
       <title>Analysis of Fishery Product Export Administration and Challenges Faced by the Department of Marine Affairs and Fisheries of Bengkalis Regency</title>
@@ -226,11 +956,11 @@
       <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
       <description><![CDATA[Reviews in Fisheries Science & Aquaculture · 2026-12-01
 
+循环水养殖系统（RAS）与鱼菜共生虽被宣传为资源高效型生产系统，但其经济可行性仍存争议；该叙述性综述综合2010–2025年78篇同行评审研究，比较独立RAS与耦合鱼菜共生的经济结构、盈利驱动因素与约束。证据表明，资本回收与持续能源依赖是RAS盈利最突出的约束，规模可改善单位经济性，但在市场价格低于资本回收阈值时单靠扩张可能不足；鱼菜共生并未消除这些约束，而是通过养分回收创造作物生产与收入多元化机会，同时增加温室设施、劳动力、生物平衡与管理复杂性，其可行性更取决于能否将回收养分转化为足够高值的园艺产品。基于NEEMO技术经济框架的阈值与敏感性分析显示，物种–市场匹配对独立RAS结果的影响可能与适度规模调整相当，而鱼菜共生的可行性对作物价值比对鱼类价值更敏感；总体而言，RAS与鱼菜共生代表两种不同的经济架构，其商业可行条件各异。
 
-
-标签：水产养殖、经济与社会政策]]></description>
-      <category>水产养殖</category>
+标签：经济与社会政策、水产养殖]]></description>
       <category>经济与社会政策</category>
+      <category>水产养殖</category>
     </item>
     <item>
       <title>Integrated transcriptomic, proteomic and functional analyses identify IFITM1 as an antiviral effector in largemouth bass (Micropterus salmoides) against LMBV infection</title>
@@ -253,12 +983,13 @@
       <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
       <description><![CDATA[Aquaculture · 2026-12-01
 
+水产养殖扩张导致富营养化废水与污泥产量上升，其含高浓度氮、磷、有机碳、抗生素和重金属，并与微生物相互作用影响营养循环、水质和鱼类健康，带来富营养化、人体中毒和抗生素抗性风险；全球层面此类废弃物多沿用一般性水与废物管理法规，缺乏专门立法。综述比较了物理化学处理与新型生物系统（RAS、biofloc、人工湿地）及厌氧消化、堆肥等资源回收途径，指出传统技术去污高效，而生物法在循环经济下资源回收前景更佳。当前面临监管指引冲突、系统集成不足和资源回收关注不够等挑战，需协调政策、加强新兴污染物监测并发展可规模化、低成本的解决方案。
 
-
-标签：水产养殖、污染与毒理、经济与社会政策]]></description>
+标签：水产养殖、污染与毒理、经济与社会政策、淡水与湖泊河流]]></description>
       <category>水产养殖</category>
       <category>污染与毒理</category>
       <category>经济与社会政策</category>
+      <category>淡水与湖泊河流</category>
     </item>
     <item>
       <title>From Experimental Efficacy to Farm Reality: Understanding Variable Probiotic Disease Control in Aquaculture</title>
@@ -274,829 +1005,90 @@
       <category>水产养殖</category>
     </item>
     <item>
-      <title>Decline of Red Grouper, Epinephelus morio , on the East Brazil Shelf: Fisheries, Catch-Only Stock Assessment, and Conservation Status</title>
-      <link>https://doi.org/10.1111/fme.70138</link>
-      <guid isPermaLink="false">10.1111/fme.70138</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Management and Ecology · 2026-11-30
+      <title>Effects of grain- and oilseed-based fermented protein on the growth and health of penaeid shrimp: An AI-driven meta-analysis</title>
+      <link>https://doi.org/10.1016/j.aqrep.2026.103943</link>
+      <guid isPermaLink="false">10.1016/j.aqrep.2026.103943</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Aquaculture Reports · 2026-12-01
 
-巴西红石斑鱼（Epinephelus morio）渔业自殖民时期延续至今，但数据有限，官方上岸量下降支持其在IUCN标准下被列为濒危（EN）。采用基于贝叶斯状态空间剩余产量模型（JABBA）的catch-only stock assessment估算东巴西陆架种群的生物学参考点：1950年至1970年代初生物量稳定，随后急剧下降，捕捞死亡率在超过可持续阈值后于2000年代后期回落；2015年B/B_MSY中位数为0.48（95%可信区间0.21–1.05），F/F_MSY为0.42（0.16–1.23），种群处于Kobe图黄色象限的概率约91%，即已过度捕捞但未正在过度捕捞（处于过度捕捞状态的概率约97%）。模型预测年渔获量100–200 t与种群重建相容（基准情景下2027–2029年达到绿色象限概率至少50%），但受生产力与资源枯竭水平不确定性及低密度效应影响，该值仅为暂定。
+对4826篇文献经AI初筛纳入20项研究，将发酵植物蛋白分为谷物基与油籽基两类，用AI驱动的meta分析评估其对对虾存活率、平均日增重、增重率和饲料转化率的影响。两类发酵蛋白均未降低存活率（P>0.05，I²=0），生长性能与鱼粉相当（P>0.05），亚组间无差异；剂量效应分析显示两者安全性一致，但油籽基在高替代比例下生长效益优于谷物基。结论支持发酵植物蛋白作为对虾饲料鱼粉替代物的安全性，并指出谷物基因氨基酸谱欠均衡需通过新型或混合菌株发酵改良品质。
 
-标签：种群评估与管理、保护与恢复、鲈鱼与石斑鱼、南美海域]]></description>
-      <category>种群评估与管理</category>
-      <category>保护与恢复</category>
-      <category>鲈鱼与石斑鱼</category>
-      <category>南美海域</category>
-    </item>
-    <item>
-      <title>Length-based stock status and fisheries management implications for Blackfin barracuda (Sphyraena qenie) in the Northern Oman Sea</title>
-      <link>https://doi.org/10.1007/s42977-026-00341-2</link>
-      <guid isPermaLink="false">10.1007/s42977-026-00341-2</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Biologia Futura · 2026-11-30
-
-
-
-标签：种群评估与管理、印度洋与南亚]]></description>
-      <category>种群评估与管理</category>
-      <category>印度洋与南亚</category>
-    </item>
-    <item>
-      <title>Fisheries are smarter - but will they be sustainable?</title>
-      <link>https://doi.org/10.1038/d41586-026-03886-3</link>
-      <guid isPermaLink="false">10.1038/d41586-026-03886-3</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Nature · 2026-11-30
-
-AI、卫星互联网与机器人技术可在气候变暖背景下同时提升捕捞效率与物种保护水平，前提是把握好二者之间的平衡。
-
-标签：综合/其他]]></description>
-      <category>综合/其他</category>
-    </item>
-    <item>
-      <title>Transforming small-scale aquatic food systems through systems thinking: a case of mud crab fisheries and aquaculture in South India</title>
-      <link>https://doi.org/10.1007/s10113-026-02733-5</link>
-      <guid isPermaLink="false">10.1007/s10113-026-02733-5</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Regional Environmental Change · 2026-11-30
-
-以印度南部青蟹（mud crab）捕捞渔业与养殖为案例，运用社会-生态系统框架及系统思维分析刻画这一小规模水产食物系统，并识别出五个转型干预点。浅层杠杆点包括改善孵化场苗种获取渠道和提供财政支持，具有情境特异性，对当地青蟹渔业与养殖转型关键，但未必适用于其他系统或区域。深层杠杆点如提升社会资本和改善气候变化适应能力则对所有水产食物系统普遍适用；改善土地权属虽同为普遍深层杠杆点，但在限制其他资源使用者时可能引发争议。
-
-标签：水产养殖、气候变化与环境、蟹类、印度洋与南亚]]></description>
-      <category>水产养殖</category>
-      <category>气候变化与环境</category>
-      <category>蟹类</category>
-      <category>印度洋与南亚</category>
-    </item>
-    <item>
-      <title>Photographic documentation of seven dead dolphins at Liido Beach, Mogadishu, Somalia, in a coastal fisheries setting</title>
-      <link>https://doi.org/10.3389/fmars.2026.2006019</link>
-      <guid isPermaLink="false">10.3389/fmars.2026.2006019</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Marine Science · 2026-11-30
-
-2025年11月29日在摩加迪沙Liido Beach的沿海渔业场景中，机会性观察到7头搁浅死亡海豚并拍摄照片，同时记录了刺网和渔获物。因照片缺乏足够诊断性形态特征，未进行物种鉴定；虽现场有刺网作业，但现有证据无法确认直接缠绕或死亡原因，故仅作为沿海渔业背景下海豚死亡的影像记录，而非确认的兼捕事件。该单一机会性记录无法反映渔业相关海豚死亡频率或种群水平影响，但为文献匮乏的索马里沿海提供了地理明确的影像资料，并提示需通过标准化记录动物状况、渔业活动、渔具特征和影像证据开展系统监测。
-
-标签：捕捞技术与兼捕、鲸豚与海兽、印度洋与南亚]]></description>
-      <category>捕捞技术与兼捕</category>
-      <category>鲸豚与海兽</category>
-      <category>印度洋与南亚</category>
-    </item>
-    <item>
-      <title>Data Integration of Observers and E-Logbooks in Quota-Based Fisheries Management: Implementation Challenges and Strategic Priorities</title>
-      <link>https://doi.org/10.29244/hhk08h04</link>
-      <guid isPermaLink="false">10.29244/hhk08h04</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Marine Fisheries : Journal of Marine Fisheries Technology and Management · 2026-11-30
-
-在印尼配额捕捞政策（QBFP）下，观察员项目与电子日志本目前分离实施；研究通过现场观察、访谈、文件审查、Likert量表感知分析（n=44）及公共选择框架，在Nizam Zachman海洋渔港以延绳钓船为案例评估二者作用、识别实施障碍并制定数据整合优先策略。电子日志本提升了上报速度与可追溯性（均值3.00），观察员则提供关键的船上直接核验；主要障碍包括网络不稳定（2.37）、设备技术问题（2.50）、渔民数字素养低、时间紧迫导致仓促填报及对观察员独立性的社会压力。文件比对发现数据不一致，如累计记录跨度达10个月、兼捕漏报；观察员交叉验证可识别上报偏差，70%渔民认可观察员提升透明度。优化整合的优先策略是简化电子日志本应用以改进上报系统，并配套人力资源能力建设与海上网络基础设施提升。
-
-标签：种群评估与管理、经济与社会政策]]></description>
-      <category>种群评估与管理</category>
-      <category>经济与社会政策</category>
-    </item>
-    <item>
-      <title>KONVERGENSI KEPENTINGAN KEAMANAN MARITIM INDONESIA DAN AUSTRALIA MELALUI INDONESIA-AUSTRALIA FISHERIES SURVEILLANCE FORUM (IAFSF)</title>
-      <link>https://doi.org/10.21776/ub.jfmr.2026.010.03.7</link>
-      <guid isPermaLink="false">10.21776/ub.jfmr.2026.010.03.7</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[JFMR-Journal of Fisheries and Marine Research · 2026-11-30
-
-印尼—澳大利亚渔业监视论坛（IAFSF）自2007年运行至2026年4月已召开25次会议，但印尼渔船（KII）越界违规仍反复出现，2023—2026年间记录到362艘KII在传统准入区外实施越界违规。研究采用定性案例研究与描述性—解释性取向，通过文献与机构资料（双边政策、法规、PSDKP-KKP与BAKAMLA-RI信息等）进行主题与比较分析，从安全/防务、经济、世界秩序/稳定三维度考察两国国家利益。结果显示印尼侧重维护管辖权、阻止KII违规、保护渔业资源与双边关系稳定，澳大利亚侧重边境安全、渔业可持续性、守法与海洋环境稳定；趋同并非利益完全一致，而是由共同利益、基于能力与权限差异的互补利益，以及可通过沟通协调管理的分歧利益（含1974年MoU Box实施）共同构成，IAFSF由此成为连接利益、信息、监视协调与跨辖区非法越境捕捞管理的制度机制。
-
-标签：经济与社会政策、综述与元分析、东南亚与西太]]></description>
-      <category>经济与社会政策</category>
-      <category>综述与元分析</category>
-      <category>东南亚与西太</category>
-    </item>
-    <item>
-      <title>Online Donation and Tourism Platform for Coral Reef Conservation with Implications for Capture Fisheries Sustainability</title>
-      <link>https://doi.org/10.29244/11krqm97</link>
-      <guid isPermaLink="false">10.29244/11krqm97</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Marine Fisheries : Journal of Marine Fisheries Technology and Management · 2026-11-30
-
-面向珊瑚礁保护与渔业可持续性的在线捐赠—旅游平台在印尼Tangkolak沿海地区完成原型开发与功能评估，整合了保护地点信息、捐赠处理、支付与购苗核验、种植批次管理、维护状态记录及旅游预订等流程。黑盒测试对10项与捐赠和旅游工作流直接相关的可追溯功能检查均达到预设输出，表明保护参与和旅游交易机制可在单一平台内实现功能集成。研究未测定珊瑚恢复、鱼类生物量、种群、渔获或渔民收入，渔业可持续性仅为文献支持的下游路径推断，需通过纵向生态与社会经济评估验证持续使用能否产生可测量的保护、渔业或生计成效。
-
-标签：保护与恢复、生态与栖息地、经济与社会政策]]></description>
-      <category>保护与恢复</category>
-      <category>生态与栖息地</category>
-      <category>经济与社会政策</category>
-    </item>
-    <item>
-      <title>Benthic connectivity of American lobster supports a unified Gulf of Maine/Georges Bank stock</title>
-      <link>https://doi.org/10.3354/meps15374</link>
-      <guid isPermaLink="false">10.3354/meps15374</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Marine Ecology Progress Series · 2026-11-30
-
-美国龙虾（Homarus americanus）底栖连通性研究支撑缅因湾/乔治浅滩为单一评估单元。基于底栖连通性分析，缅因湾与乔治浅滩的龙虾种群应视为统一的管理单元（stock），而非彼此独立的种群。
-
-标签：生态与栖息地、种群评估与管理、北大西洋]]></description>
-      <category>生态与栖息地</category>
-      <category>种群评估与管理</category>
-      <category>北大西洋</category>
-    </item>
-    <item>
-      <title>Trace Element Contamination in Commonly Consumed Dried Fish From Major Wholesale Markets of Dhaka, Bangladesh: A Deterministic Screening-Level Human Health Risk Assessment</title>
-      <link>https://doi.org/10.1007/s12011-026-05397-8</link>
-      <guid isPermaLink="false">10.1007/s12011-026-05397-8</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Biological Trace Element Research · 2026-11-30
-
-
-
-标签：经济与社会政策、印度洋与南亚]]></description>
-      <category>经济与社会政策</category>
-      <category>印度洋与南亚</category>
-    </item>
-    <item>
-      <title>Identification of Ectoparasite in Brek Fish ( Puntius orphoides ) in Sumedang Cimanuk River</title>
-      <link>https://doi.org/10.18343/jipi.32.1.110-116</link>
-      <guid isPermaLink="false">10.18343/jipi.32.1.110-116</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Jurnal Ilmu Pertanian Indonesia · 2026-11-30
-
-2024年5–7月在Sumedang Cimanuk河设4个采样站，每周采样共4周，以cast net、钓竿和鱼笼捕获133尾鱼（9种、6科），检查brek鱼（Puntius orphoides）体外寄生虫的种类、感染强度和患病率。检出7个属的体外寄生虫，包括Trichodina、Trichodinella、Ichthyophthirius、Dactylogyrus、Gyrodactylus、Chilodonella和Transversotrema。Chilodonella感染强度最高（2.75），Transversotrema最低（0.4）；Dactylogyrus患病率最高（44.36%），Transversotrema最低（8.27%）。brek鱼患病率最高达85.7%，最低为4.7%。
-
-标签：疾病与免疫]]></description>
-      <category>疾病与免疫</category>
-    </item>
-    <item>
-      <title>Price Shock Transmission Between Coastal and Freshwater Fish in Bangladesh: Implications for the Industry and Food Security</title>
-      <link>https://doi.org/10.1111/1467-8489.70174</link>
-      <guid isPermaLink="false">10.1111/1467-8489.70174</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Australian Journal of Agricultural and Resource Economics · 2026-11-30
-
-基于SVAR模型分析孟加拉国沿海鱼（hilsa、银鲳）与淡水鱼（rohu、catla）零售价格动态，发现价格传导呈非对称性：沿海鱼尤其是hilsa对淡水鱼价格影响显著，而淡水鱼对沿海市场影响有限；rohu与catla价格互依性强，反映淡水鱼种间消费替代性。跨鱼种价格联动提示需协调政策与定向投资以稳定价格、增强韧性并保障鱼类可负担获取。
-
-标签：经济与社会政策、鲤科鱼类、淡水与湖泊河流、印度洋与南亚]]></description>
-      <category>经济与社会政策</category>
-      <category>鲤科鱼类</category>
-      <category>淡水与湖泊河流</category>
-      <category>印度洋与南亚</category>
-    </item>
-    <item>
-      <title>Contributions of benthic microalgae to organic matter pathways in a bar-built estuary: a multi-habitat isotope and pigment approach</title>
-      <link>https://doi.org/10.3354/meps15377</link>
-      <guid isPermaLink="false">10.3354/meps15377</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Marine Ecology Progress Series · 2026-11-30
-
-以多生境稳定同位素与色素标记，量化沙坝型河口不同生境中底栖微藻对有机质来源的贡献。结果显示底栖微藻在多个生境的食物网有机质通路中具有重要作用，其相对贡献随生境与水文梯度变化。
-
-标签：生态与栖息地、藻类与海藻]]></description>
-      <category>生态与栖息地</category>
-      <category>藻类与海藻</category>
-    </item>
-    <item>
-      <title>A comparative study of language management in adjacent spaces: signage at The University of Hong Kong and Sai Ying Pun Dried Seafood Street</title>
-      <link>https://doi.org/10.54254/2753-7080/2026.39731</link>
-      <guid isPermaLink="false">10.54254/2753-7080/2026.39731</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Advances in Humanities Research · 2026-11-30
-
-This study examines language choices in six photographic scenes from The University of Hong Kong (HKU) and Sai Ying Pun Dried Seafood Street, two adjacent but functionally contrasting settings in Hong Kong, China.
-
-标签：综合/其他、中国近海与内陆]]></description>
-      <category>综合/其他</category>
-      <category>中国近海与内陆</category>
-    </item>
-    <item>
-      <title>Protected on paper: returning Atlantic manta rays reveal gaps in marine protected area coverage in the northwestern Caribbean Sea</title>
-      <link>https://doi.org/10.3389/frish.2026.1970593</link>
-      <guid isPermaLink="false">10.3389/frish.2026.1970593</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Fish Science · 2026-11-30
-
-2010–2022年墨西哥西北加勒比海4个蝠鲼聚集点的照片识别记录共识别237尾个体（272次 encounter），仅6%在后续年份重捕（最长9.7年），站点间性比差异显著（Holbox 1:6、Manta Valley 1:4偏雌，Cape Banks 9:1偏雄）。20%个体有损伤，其中25例为人为致伤、22例由渔具造成，且凡记录到损伤的站点均有渔具伤。Manta Valley与Cape Banks两个聚集点完全位于保护区之外，现有保护区边界未覆盖其全部栖息地，处于或邻近保护区边缘站点的渔具伤与 edge effect 一致；建议与当地渔业社区协商，将保护范围扩展至整个聚集栖息地并配套季节性措施，以降低渔具这一主要人为压力。
-
-标签：保护与恢复、捕捞技术与兼捕、鲨鱼与鳐类、加勒比与墨西哥湾]]></description>
-      <category>保护与恢复</category>
-      <category>捕捞技术与兼捕</category>
-      <category>鲨鱼与鳐类</category>
-      <category>加勒比与墨西哥湾</category>
-    </item>
-    <item>
-      <title>ASSESSMENT OF SEAGRASS MEADOW CONDITION IN THE BANDA SEA MARINE PROTECTED AREA</title>
-      <link>https://doi.org/10.21776/ub.jfmr.2026.010.03.9</link>
-      <guid isPermaLink="false">10.21776/ub.jfmr.2026.010.03.9</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[JFMR-Journal of Fisheries and Marine Research · 2026-11-30
-
-班达海海洋保护区可持续渔业区海草床评估显示，2021年8月五个固定监测站的平均海草盖度为48.93%（36.67%–63.71%），按国家分类属“较不丰富/较不健康”等级；附生植物与大型藻类盖度分别为8.04%和12.23%。共记录11种海草，以Cymodocea rotundata相对盖度最高（34.65%），其次为Thalassia hemprichii（21.51%）和Oceana serrulata（14.60%），Shannon多样性指数1.81。2015–2024年总盖度波动明显，由2015年72.54%骤降至2016年34.83%，2022–2024年回升至58.79%–62.90%，但2024年仍低于2015年水平。
-
-标签：保护与恢复、生态与栖息地、东南亚与西太]]></description>
-      <category>保护与恢复</category>
-      <category>生态与栖息地</category>
-      <category>东南亚与西太</category>
-    </item>
-    <item>
-      <title>Inclusions of by-products from marine-based integrated multitrophic aquaculture systems for black soldier fly (Hermetia illucens) larvae</title>
-      <link>https://doi.org/10.3389/fsufs.2026.1979846</link>
-      <guid isPermaLink="false">10.3389/fsufs.2026.1979846</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Sustainable Food Systems · 2026-11-30
-
-以黑水虻（Hermetia illucens）幼虫为对象，在两项独立试验中分别将海洋型IMTA系统产出的生物絮团和石莼（Ulva lactuca）按0%–100%梯度替代对照饲料（鸡饲料）进行饲喂。石莼添加≥5%即显著降低幼虫个体重、生物量和废物减量指数（WRI），≥50%才影响存活率；生物絮团≥15%显著降低个体重和WRI，≥20%显著降低总生物量，75%时存活率显著下降、100%时全部死亡。后续试验表明，添加≥4% NaCl即显著降低存活率和总生物量、≥8%降低WRI、12%降低个体重，提示盐分过高可能是生物絮团组表现不佳的原因；添加泥炭藓未能缓解石莼的不良效应。总体而言，海洋型IMTA副产物虽可作为黑水虻饲料原料，但会通过盐分过高、胶凝特性及养分可利用性下降等不同机制损害其生产性能。
-
-标签：水产养殖、加工品质与食品、生态与栖息地、藻类与海藻、淡水与湖泊河流]]></description>
-      <category>水产养殖</category>
-      <category>加工品质与食品</category>
-      <category>生态与栖息地</category>
-      <category>藻类与海藻</category>
-      <category>淡水与湖泊河流</category>
-    </item>
-    <item>
-      <title>Polyhydroxyalkanoates (PHAs) from marine macroalgae: a circular and sustainable bioeconomy approach to bioplastic production</title>
-      <link>https://doi.org/10.1038/s41598-026-76317-y</link>
-      <guid isPermaLink="false">10.1038/s41598-026-76317-y</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Scientific Reports · 2026-11-30
-
-以4种大型海藻（Mariaramirezia doryphora、Ellisolandia elongata、Ulva compressa、Colpomenia sinuosa）生物质为原料，用氯仿制备粗提物并评估PHA的积累与提取。FT-IR与GC/MS表征确认了提取物中PHA的结构身份及其解聚为3-羟基十二酸等单体共聚酯产物。M. doryphora和E. elongata的PHA得率最高，分别为3.65%和2.42%（w/w，干重），表明多种海藻原料均存在PHA单体衍生物并具开发潜力。
-
-标签：综合/其他、藻类与海藻]]></description>
-      <category>综合/其他</category>
-      <category>藻类与海藻</category>
-    </item>
-    <item>
-      <title>Evaluating Backpack Electrofishing Reach Length for Native Trout Assessment in Mountain and Headwater Streams</title>
-      <link>https://doi.org/10.1111/fme.70136</link>
-      <guid isPermaLink="false">10.1111/fme.70136</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Management and Ecology · 2026-11-30
-
-在阿尔伯塔东部坡地243个落基山及山麓溪流站点，评估短于省级标准300 m的河段长度能否充分反映鱼类物种丰富度、本地鳟鱼捕获情况及Westslope Cutthroat Trout、Bull Trout和Athabasca Rainbow Trout的相对丰度。200 m河段在多数溪流规模下可检出90%的预期物种丰富度，较窄溪流仅需100 m；90%以上捕获到本地鳟鱼的站点在首个150 m内即检出，较浅站点在100 m即达阈值。相对丰度估计无论河段长度均高度变异，超过150 m后精度无改善，反映多数站点鳟鱼密度天然偏低。现有300 m省级标准超出多数东部坡地溪流物种观测所需，在鳟鱼密度天然偏低时 presence-absence 方法可能比丰度估计更高效。
-
-标签：捕捞技术与兼捕、鲑鳟鱼类、淡水与湖泊河流]]></description>
-      <category>捕捞技术与兼捕</category>
-      <category>鲑鳟鱼类</category>
-      <category>淡水与湖泊河流</category>
-    </item>
-    <item>
-      <title>Optimizing plus-group configuration in Virtual Population Analysis of long-lived species: a simulation approach using the Japanese flounder life history</title>
-      <link>https://doi.org/10.1007/s12562-026-02053-x</link>
-      <guid isPermaLink="false">10.1007/s12562-026-02053-x</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Science · 2026-11-30
-
-基于牙鲆生活史参数开展1000次Monte Carlo模拟，评估VPA中plus-group年龄（5+、7+、10+、12+）与体重计算方法对产卵亲鱼生物量、补充量及MSY参考点估计精度的影响。较年轻的plus-group（5+、7+）系统性高估产卵亲鱼生物量和MSY水平产卵生物量，而10+、12+的估计值与全年龄参考值偏差在2%以内；补充量估计对plus-group选择不敏感。结果表明，现行牙鲆评估采用7+ plus-group可能导致MSY目标下的产卵生物量偏差，建议将plus-group设于生长趋于平台期的年龄（牙鲆为10+或12+），并优先采用实测体重数据。
-
-标签：种群评估与管理、生物学与生理、鲆鲽类]]></description>
-      <category>种群评估与管理</category>
-      <category>生物学与生理</category>
-      <category>鲆鲽类</category>
-    </item>
-    <item>
-      <title>Weissella cibaria Z-9 Modulates Gut Microbiota and Metabolic Homeostasis and Protects Grass Goldfish ( Carassius auratus ) Against Aeromonas hydrophila</title>
-      <link>https://doi.org/10.1111/jfd.70334</link>
-      <guid isPermaLink="false">10.1111/jfd.70334</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Diseases · 2026-11-30
-
-从健康草鱼肠道分离的Weissella cibaria Z-9具备耐低pH与胆盐、强自聚集、与Aeromonas hydrophila共聚集、黏附原代肠道上皮细胞及成膜能力，且无溶血活性，其无细胞上清具类细菌素活性并可破坏细菌膜。六周投喂试验中，日粮添加Z-9改善生长性能，将腹腔攻毒A. hydrophila后的存活率由31%提高至64%，并钝化IL-6与TNF-α反应、提高IL-10与IgM水平、更好维持肠道结构。肠道菌群以Z-9为优势菌且多样性下降，非靶向代谢组显示含支链氨基酸肽、精氨酸相关代谢物及核苷耗竭，菌群与代谢谱一致（Mantel r=0.56），基因组编码功能与代谢变化吻合，提示优势菌进行精氨酸与支链氨基酸分解代谢；Z-9通过直接拮抗、竞争排斥和肠道代谢重塑发挥保护作用。
-
-标签：疾病与免疫、营养与饲料、鲤科鱼类]]></description>
-      <category>疾病与免疫</category>
+标签：营养与饲料、综述与元分析、虾类]]></description>
       <category>营养与饲料</category>
-      <category>鲤科鱼类</category>
-    </item>
-    <item>
-      <title>Temperature-Dependent Pharmacokinetics and Tissue Distribution of Flumequine in Black Rockfish ( Sebastes schlegelii ) Following Oral Administration</title>
-      <link>https://doi.org/10.1111/jfd.70331</link>
-      <guid isPermaLink="false">10.1111/jfd.70331</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Diseases · 2026-11-30
-
-以黑鲷（Sebastes schlegelii）为对象，比较13°C与22°C水温下口服20 mg/kg氟甲喹（flumequine, FLU）后的血清药代动力学与组织分布。两温度下吸收均良好（Cmax分别为12.76与10.68 μg/mL），但升温使总清除率由0.07升至0.27 L/h/kg、消除半衰期由20 h缩短至12 h、AUC由274.12降至73.56 h·μg/mL，全身暴露明显降低。肌肉中FLU暴露最高，其组织/血清AUC比高于肝、肾；按Cmax/MIC≥8推算的折点MIC为13°C 1.60 μg/mL、22°C 1.34 μg/mL，提示在较宽水温范围内仍具抗菌效力。与作者前期噁喹酸数据比较，FLU吸收与全身暴露更优，尤以低温下明显，更适合低温期黑鲷细菌病治疗。
-
-标签：疾病与免疫、鲉形目与底栖鱼]]></description>
-      <category>疾病与免疫</category>
-      <category>鲉形目与底栖鱼</category>
-    </item>
-    <item>
-      <title>Fluid dynamics of feeding and swimming in barnacle (Semibalanus balanoides) nauplii</title>
-      <link>https://doi.org/10.3354/meps15362</link>
-      <guid isPermaLink="false">10.3354/meps15362</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Marine Ecology Progress Series · 2026-11-30
-
-以藤壶（Semibalanus balanoides）无节幼体为对象，量化分析其摄食与游泳的流体动力学行为，以理解高捕食风险下幼体在海洋环境中的存活机制。
-
-标签：生物学与生理、水母与浮游动物]]></description>
-      <category>生物学与生理</category>
-      <category>水母与浮游动物</category>
-    </item>
-    <item>
-      <title>Fish consumption patterns and economic significance of inland fisheries: the case of Maji District, West Omo Zone, Southwestern Ethiopia</title>
-      <link>https://doi.org/10.1186/s44365-026-00053-7</link>
-      <guid isPermaLink="false">10.1186/s44365-026-00053-7</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Aquaculture Science and Management · 2026-11-30
-
-埃塞俄比亚西南部Maji District的内陆渔业消费与商业化程度研究，基于328户混合方法调查（Dega、Kushanta、Genbab三kebele），评估社区食鱼态度、鱼品生产的经济意义及结构性制约。受访者以16–40岁（77.4%）、受过正规教育（>86%）为主，但鱼品消费极低：88.08%男性和80.00%女性每年仅食鱼数次，无每日或每周消费者。85.67%归因于本地产量不足、85.97%归因于市场价格不利，53.66%因采后处理差、缺乏冷链和价值链整合而未能获得最优利润。结论建议建立小规模示范养殖点、开展孵化与亲鱼管理培训及本地市场基础设施建设。
-
-标签：经济与社会政策、水产养殖]]></description>
-      <category>经济与社会政策</category>
-      <category>水产养殖</category>
-    </item>
-    <item>
-      <title>Electronic monitoring versus self-reported logbooks in a Brazilian pelagic longline tuna fishery: Species-specific discrepancies, bycatch underreporting, and implications for fisheries monitoring</title>
-      <link>https://doi.org/10.1016/j.fishres.2026.107943</link>
-      <guid isPermaLink="false">10.1016/j.fishres.2026.107943</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Research · 2026-11-30
-
-在巴西金枪鱼延绳钓渔船上开展电子监控系统（EMS）试点，比较118次作业中EMS视频记录与自报日志在目标种、兼捕及濒危保护（PET）物种上的一致性。EMS记录3843次捕获事件而日志仅2633次，总体差异31.49%；大眼金枪鱼和黄鳍金枪鱼计数差异<1%、kappa约0.71和0.62，而剑鱼被严重低报（1118 vs 343尾，差异69.3%，kappa约0.11），主要源于小型低值幼鱼。鲯鳅、刺鲅、鳐类及非蓝鲨类等兼捕类群在EMS中记录远多于日志，海龟互作几乎完全缺失于日志（58 vs 1次，差异98.3%）。不一致主要源于日志的漏报（假阴性），尤其集中于兼捕和PET类群；覆盖甲板与外部起绳区的顶置摄像头提供最稳定的视觉覆盖，表明简易EMS配置可显著提升中上层延绳钓渔获与兼捕数据的完整性和可靠性。
-
-标签：捕捞技术与兼捕、金枪鱼与鲭类、鲨鱼与鳐类、南美海域]]></description>
-      <category>捕捞技术与兼捕</category>
-      <category>金枪鱼与鲭类</category>
-      <category>鲨鱼与鳐类</category>
-      <category>南美海域</category>
-    </item>
-    <item>
-      <title>Trait-Based Predictors of Space Use in Temperate Reef Fish: Patterns From Multispecies Acoustic Telemetry</title>
-      <link>https://doi.org/10.1111/faf.70133</link>
-      <guid isPermaLink="false">10.1111/faf.70133</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fish and Fisheries · 2026-11-30
-
-整合欧洲25°纬度、60°经度范围内30种鱼类850尾个体的声学遥测数据，检验空间利用与营养级、栖息地利用、洄游行为和繁殖状态的关系。空间利用随营养级升高而增大，中上层和洄游个体及繁殖季期间的空间利用更大；未发现体型与空间利用之间的异速缩放，提示生态需求可能压过生理约束。结果可用于预测鱼类移动并指导MPA等空间保护措施设计。
-
-标签：生态与栖息地、保护与恢复、生物学与生理]]></description>
-      <category>生态与栖息地</category>
-      <category>保护与恢复</category>
-      <category>生物学与生理</category>
-    </item>
-    <item>
-      <title>Biodiversity production benefits in aquaculture depend on precision ecological design: a meta-analysis</title>
-      <link>https://doi.org/10.1038/s41467-026-79953-0</link>
-      <guid isPermaLink="false">10.1038/s41467-026-79953-0</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Nature Communications · 2026-11-30
-
-对1,557组观测的全球meta分析显示，多物种养殖较单养可使水生动物体重提高7.06%、体长提高2.89%。调节变量分析表明，体增重与骨骼伸长的主要驱动因子部分不同但存在重叠；滤食性软体动物与草食性种类间的饲料互补性可在同一水层内带来显著增益，无需垂向空间分隔。增益受集约化制约：随目标种优势度上升，增重线性下降；随放养密度增加，增益非线性衰减；海水环境中的生长增益比淡水更稳健。
-
-标签：水产养殖、生态与栖息地、综述与元分析]]></description>
-      <category>水产养殖</category>
-      <category>生态与栖息地</category>
       <category>综述与元分析</category>
-    </item>
-    <item>
-      <title>Fish and squids form three distinct mesopelagic biogeographical provinces across Arctic seas</title>
-      <link>https://doi.org/10.1038/s41598-026-79515-w</link>
-      <guid isPermaLink="false">10.1038/s41598-026-79515-w</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Scientific Reports · 2026-11-29
-
-基于2012—2019年四个北极海域的声学-拖网数据，在Beaufort海、Baffin湾和Barents海北部发现持续的中层散射层，而加拿大北极群岛北部未见，且中层后向散射强度向北极中央海盆递减。拖网渔获物中鱼类和头足类可划分为三个中层生物地理省：西部北极区以幼体polar cod（Boreogadus saida）为主，Baffin湾东南部（西部boreal-Arctic区）以glacier lanternfish（Benthosema glaciale）最丰，Barents海北部（东部boreal-Arctic区）为多样性较高的boreal-Arctic群落。温带种随亚北极大西洋暖水平流输入支撑东西两个boreal-Arctic省，而寒冷覆冰条件有利于高度适应的polar cod在西部北极区占优；boreal expatriates与polar cod幼体共同构成高纬边缘北极海区一个被忽视且广泛分布的中层生态位。
-
-标签：生态与栖息地、头足类、极地与南大洋、北大西洋]]></description>
-      <category>生态与栖息地</category>
-      <category>头足类</category>
-      <category>极地与南大洋</category>
-      <category>北大西洋</category>
-    </item>
-    <item>
-      <title>Synergistic impact of thermal plumes and climate variability on fish deformities: a 32-year record at a nuclear power plant</title>
-      <link>https://doi.org/10.1038/s41598-026-82534-2</link>
-      <guid isPermaLink="false">10.1038/s41598-026-82534-2</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Scientific Reports · 2026-11-29
-
-基于台湾第二核电厂1994–2026年逾30年的记录，分析了温排水与年代际气候变率对鲻（Planiliza macrolepis）和细鳞鯻（Terapon jarbua）骨骼畸形发生率的协同影响。秋季畸形高发与夏季排水高温相关，2009–2015年排水与环境水温差更大时畸形率高于1997–2003年，2003–2009年畸形率随水温波动并与太平洋年代际振荡（PDO）相关的 regime shift 同步。2023年电厂退役后畸形个体不再出现，提示制定兼顾工业排放与气候变暖的前瞻性温排水标准。
-
-标签：综合/其他]]></description>
-      <category>综合/其他</category>
-    </item>
-    <item>
-      <title>Assessment of Commercial Smoked Fish Quality and Experimental Evaluation of Different Smoking Techniques on Microbiological, Physicochemical, and Sensory Quality of Atlantic Herring and Salmon</title>
-      <link>https://doi.org/10.21608/ejvs.2026.534523.4066</link>
-      <guid isPermaLink="false">10.21608/ejvs.2026.534523.4066</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Egyptian Journal of Veterinary Sciences · 2026-11-29
-
-对埃及本地市场100份商品烟熏鱼样（85份鲱鱼、15份鲑鱼）进行寄生虫、微生物及品质劣变调查，并比较传统热熏/冷熏与热屏障熏制（热袋、烤箱、液熏）对鲑鱼和鲱鱼微生物、理化及感官品质的影响。市场样品中鲱鱼微生物负荷更高、品质劣变指标更差，30.59%检出活体简单异尖线虫（Anisakis simplex）幼虫，鲑鱼样品均未检出寄生虫。实验条件下各热屏障处理均显著抑菌，其中热袋熏制杀菌效果最强（APC降幅最大，酵母/霉菌未检出），而冷熏与液熏抑菌较弱、APC与大肠菌群较高；高温方法略增脂质氧化，但有效抑制生物胺（组胺降至检出限或未检出）及TVB-N、TMA，冷熏与液熏则脂质稳定性较好但TVB-N（最高15.91 mg%）和组胺积累更高。热熏总体感官可接受性最高，热袋处理质地评分最优，热屏障熏制（尤其热袋法）可作为水产业有效、环保、清洁标签的可持续创新工艺。
-
-标签：加工品质与食品、疾病与免疫、经济与社会政策、鲑鳟鱼类、饵料鱼类]]></description>
-      <category>加工品质与食品</category>
-      <category>疾病与免疫</category>
-      <category>经济与社会政策</category>
-      <category>鲑鳟鱼类</category>
-      <category>饵料鱼类</category>
-    </item>
-    <item>
-      <title>Mamdani Fuzzy Control for Betta Fish Aquarium Water Circulation Based on Turbidity and Water Level</title>
-      <link>https://doi.org/10.62535/eh7fy085</link>
-      <guid isPermaLink="false">10.62535/eh7fy085</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Applied Science, Technology & Humanities · 2026-11-29
-
-针对斗鱼对强水流敏感、连续机械过滤易造成过度水流的问题，设计基于浊度与水位的Mamdani模糊逻辑水循环控制系统；系统用模拟浊度传感器与HC-SR04超声传感器，经ESP32进行Mamdani模糊推理，输出PWM占空比控制直流循环泵，采用9条规则、最小蕴含、最大聚合与重心去模糊化。多场景评估显示控制精确，如20 NTU、13 cm水位时连续解析重心输出36.06%、MATLAB离散仿真（1001点）输出36.03%，绝对误差0.03%；占空比低于10%时失效保护关机以防干转。局限为浊度采用模拟值未做物理校准、泵的动态评估为理论性且未验证实际流量。
-
-标签：综合/其他、其他淡水鱼]]></description>
-      <category>综合/其他</category>
-      <category>其他淡水鱼</category>
-    </item>
-    <item>
-      <title>Preliminary Study on Cadmium and Lead Accumulation in Tissues fish (Pagrus pagrus) from Eastern Libyan Coast</title>
-      <link>https://doi.org/10.71147/v5jd1n41</link>
-      <guid isPermaLink="false">10.71147/v5jd1n41</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Derna Academy Journal for Applied Sciences · 2026-11-29
-
-为评估利比亚东部德尔纳沿岸红鲷（Pagrus pagrus）组织中镉、铅的生物累积及其消费健康风险，于2026年夏季在德尔纳以东的Ras al-Tin和以西的Al-Haniya两个区域采样，用原子吸收分光光度法测定肝脏和肌肉中的金属浓度。结果显示两区域重金属浓度差异明显，Ras al-Tin浓度最高，肝脏高于肌肉；该区域铅、镉浓度超过国际允许限值，尤其是作为人类食用部分的肌肉，而Al-Haniya样品两元素浓度较低且处于国际标准安全范围内。结果表明Ras al-Tin存在明显环境污染，可能与人为活动有关，对消费者构成潜在健康风险；但作者强调这是初步研究，需更广泛研究方可定论，并强调持续监测与污染源控制的必要性。
-
-标签：污染与毒理、鲈鱼与石斑鱼]]></description>
-      <category>污染与毒理</category>
-      <category>鲈鱼与石斑鱼</category>
-    </item>
-    <item>
-      <title>Integrated Sustainability Assessment of Aquaculture Using Indicator Sets and the DPSIR-MULINO Framework: A Review</title>
-      <link>https://doi.org/10.29303/jfh.v6i4.12311</link>
-      <guid isPermaLink="false">10.29303/jfh.v6i4.12311</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Health · 2026-11-29
-
-该综述评估将定量指标集与DPSIR框架耦合、并在MULINO mDSS决策支持软件中运行的农场级方法，用以整合环境、经济与社会三大支柱；基于2007–2025年33篇文献的叙述性综述，流程为指标选取、农场原始数据采集、按DPSIR归类、敏感性分析赋权及简单加性加权聚合为子指数与0–100总指数。对尼罗罗非鱼、海藻和凡纳滨对虾（Penaeus vannamei）的应用显示，无一系统在三大支柱上均表现优异，社会或经济支柱通常最弱；虾塘中间放养密度20尾/m²总指数最高（69），而6和50尾/m²在经济上不可行。主要局限包括样本小且无重复、软件导出权重、情景相对得分、温室气体测量不确定及社会指标狭窄，尚需更广泛重复验证、参与式赋权、绝对参考值和生命周期评价耦合后才能指导政策（包括印尼对虾养殖）。
-
-标签：综述与元分析、水产养殖、经济与社会政策、虾类]]></description>
-      <category>综述与元分析</category>
-      <category>水产养殖</category>
-      <category>经济与社会政策</category>
       <category>虾类</category>
     </item>
     <item>
-      <title>Structure of the hardware modules of an automated video analytics complex for aquaculture in a recirculating aquaculture system</title>
-      <link>https://doi.org/10.21869/2223-1560-2026-30-3-146-171</link>
-      <guid isPermaLink="false">10.21869/2223-1560-2026-30-3-146-171</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Proceedings of the Southwest State University · 2026-11-29
+      <title>Invisible Labour, Intersecting Inequalities: A Systematic Literature Review of Women in Seaweed Aquaculture in the Global South</title>
+      <link>https://doi.org/10.1111/raq.70231</link>
+      <guid isPermaLink="false">10.1111/raq.70231</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Reviews in Aquaculture · 2026-12-01
 
-面向循环水养殖系统（RAS），提出一种自动化视频分析复合系统的硬件模块架构，通过水上与水下视觉监测鱼群行为与生理状态，并结合电化学与光学传感器及执行机构实现实时反馈。系统支持疾病早期预测与投饲自动化，旨在将被动环境监测转变为预测性监测，以降低能耗、算力与饲料成本并提升RAS整体产能。
+基于PRISMA流程系统筛选1995—2026年61项研究，采用归纳主题综合与交叉性理论分析全球南方女性在海藻养殖中的参与。识别出社会文化、经济、地理与环境四个相互强化的边缘化维度，共同制约女性获取资源、决策、市场、技术与生计机会，且其效应随治理安排、市场结构、生态条件及女性社会位置而异。女性通过日常应对、生计多样化、集体组织、技术创新与制度参与等连续谱系策略作出回应，但多为补偿性而非结构性变革。据此提出“交叉边缘化与适应性回应”框架，将女性参与概念化为结构约束与能动性的动态交互，而非从边缘化到赋权的线性进程。
 
-标签：水产养殖]]></description>
+标签：经济与社会政策、综述与元分析、水产养殖、藻类与海藻、全球/多区域]]></description>
+      <category>经济与社会政策</category>
+      <category>综述与元分析</category>
       <category>水产养殖</category>
+      <category>藻类与海藻</category>
+      <category>全球/多区域</category>
     </item>
     <item>
-      <title>Detection of paralytic shellfish poisoning toxin in green mussel (Perna viridis) sold in supermarkets of Samar, Philippines</title>
-      <link>https://doi.org/10.26656/fr.2017.10(6).179</link>
-      <guid isPermaLink="false">10.26656/fr.2017.10(6).179</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Food Research · 2026-11-29
+      <title>Olfactory sensitivity to natural and artificial odours in Pacific salmon</title>
+      <link>https://doi.org/10.1111/jfb.70749</link>
+      <guid isPermaLink="false">10.1111/jfb.70749</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Fish Biology · 2026-12-01
 
-用MaxSignal Saxitoxin ELISA试剂盒检测菲律宾Samar省三家超市（Catbalogan、Tarangnan、Jiabong）出售的新鲜绿贻贝（Perna viridis）中石房蛤毒素（STX）含量，共采样20 kg。所有样品均检出STX，浓度分别为Catbalogan 8.84–12.69 µg/100 g、Tarangnan 5.96–9.95 µg/100 g、Jiabong 6.10–8.38 µg/100 g，均低于菲律宾60.0 µg/100 g贝肉限量，但BFAR第32号贝类公报（2021年11月26日）已宣布该区域无毒赤潮。作者指出长期低剂量STX暴露可致神经元抑制并与空间记忆损伤相关，超市中STX持续存在具有公共卫生意义。
+以电生理记录测定银鲑（Oncorhynchus kisutch）嗅觉上皮对morpholine、PEA及淡水天然化合物和复合气味的检测阈值与相对敏感性。morpholine和PEA的嗅觉可检测性相对较差，而氨基酸和胆汁酸的检测浓度低数个数量级；同时鉴定出若干鲑科鱼类可嗅觉检测、可能参与归巢的新天然化合物。结果表明化合物可检测性差异很大，实验中常用的两种化合物阈值较高，向孵化场水体低成本添加无害化合物或可影响孵化场鲑鱼的归巢忠实度。
 
-标签：经济与社会政策、贝类、东南亚与西太]]></description>
+标签：水产养殖、鲑鳟鱼类、淡水与湖泊河流]]></description>
+      <category>水产养殖</category>
+      <category>鲑鳟鱼类</category>
+      <category>淡水与湖泊河流</category>
+    </item>
+    <item>
+      <title>Divergent abundance responses and persistent size synchrony among three gadid species in a warming Gulf of Alaska</title>
+      <link>https://doi.org/10.3354/meps15383</link>
+      <guid isPermaLink="false">10.3354/meps15383</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Marine Ecology Progress Series · 2026-12-01
+
+在阿拉斯加湾Kodiak岛20年（含2014–2016海洋热浪）的0龄幼鱼调查中，用动态因子分析（DFA）和成对相关比较太平洋鳕、狭鳕和黄线狭鳕的丰度与体长动态。幼鱼丰度呈区域和季节特异的潜在动态、与春季区域温度无关，且暖期（2014–2025）种间同步性减弱、黄线狭鳕与另两种逐渐脱耦。相反，7月和8月幼鱼体长异常在三物种间高度同步，DFA提取的单一共享潜在趋势与区域海温密切跟踪（7月r=0.79，8月r=0.83），三物种自2014–2016热浪起均呈明显正体长异常。7–8月标准化体长变化估计的表观生长几乎无系统性升温效应，提示体长同步主要形成于定居前，源于产卵物候、胚胎发育和幼体生长的共同响应而非定居后生长。
+
+标签：气候变化与环境、种群评估与管理、生物学与生理、鳕鱼类、北太平洋]]></description>
+      <category>气候变化与环境</category>
+      <category>种群评估与管理</category>
+      <category>生物学与生理</category>
+      <category>鳕鱼类</category>
+      <category>北太平洋</category>
+    </item>
+    <item>
+      <title>Terrigenous nutrient pulses facilitate shifts in reef fish community structure and feeding through trophic plasticity</title>
+      <link>https://doi.org/10.3354/meps15380</link>
+      <guid isPermaLink="false">10.3354/meps15380</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Marine Ecology Progress Series · 2026-12-01
+
+海底地下水排放（SGD）在潮汐驱动下脉冲式输入富营养陆源淡水，形成时间变动的资源补贴。通过视频调查、植食性测定和营养盐分析比较受SGD影响与对照站点，发现SGD峰值期物种丰富度高出58%，群落以杂食性和植食性鱼类增多为特征，并出现长期监测数据中缺失的广盐性种。杂食鱼仅在SGD站点表现明显的摄食可塑性，低潮排放脉冲时转向水体摄食；植食强度经两条独立途径增强：SGD站点藻类因氮含量较高被摄食速率提高3倍，而SGD站点鱼类的摄食速率无论藻类来源均提高6倍。结果表明SGD通过形成独特群落、摄食策略的时间变动及营养富集与植食增强的耦合，驱动珊瑚礁结构与功能。
+
+标签：生态与栖息地、经济与社会政策]]></description>
+      <category>生态与栖息地</category>
       <category>经济与社会政策</category>
+    </item>
+    <item>
+      <title>On the egg masses and ecology of the rare deep-water gastropod Laubierina peregrinator in the Mar del Plata Submarine Canyon (southwestern Atlantic)</title>
+      <link>https://doi.org/10.3389/fmars.2026.1936739</link>
+      <guid isPermaLink="false">10.3389/fmars.2026.1936739</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Frontiers in Marine Science · 2026-12-01
+
+2025年Talud Continental IV航次在Mar del Plata海底峡谷（西南大西洋）通过ROV SuBastian直接观察并采集了稀有深海腹足类Laubierina peregrinator的活体与卵群，首次详细描述其卵群、宿主关联及繁殖特征。所有个体均与海百合关联，涉及至少3种宿主，提示非专一性宿主关系；卵群由15–22个半透明近球形胶囊螺旋附着于海百合茎或卷枝，每囊含460–538个卵或胚胎，发育阶段从卵裂前至最多16细胞期。胶囊排列与附着方式提示对强水动力和硬基质有限的深海环境的适应；与成体共存的小型底栖个体缺乏发育的雄性生殖结构，不支持此前提出的幼态雄虫假说，表明其繁殖生物学比先前认知更复杂。卵群与成体共同出现于海百合上，支持多生活阶段紧密生态关联；可能的浮游营养发育和teleplanic幼虫可解释该种在深海的广布格局。
+
+标签：综合/其他、贝类]]></description>
+      <category>综合/其他</category>
       <category>贝类</category>
-      <category>东南亚与西太</category>
-    </item>
-    <item>
-      <title>Horizontal and vertical movement patterns of Baird’s beaked whales Berardius bairdii in the waters around Japan</title>
-      <link>https://doi.org/10.1007/s12562-026-02056-8</link>
-      <guid isPermaLink="false">10.1007/s12562-026-02056-8</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Science · 2026-11-29
-
-对14头贝氏喙鲸（Berardius bairdii）布放结合数据记录仪与ARGOS卫星发射器的标签，回收13头标签，获得其下潜/出水剖面及移动位置数据。个体呈多方向移动，初夏向南移动不同于其他海洋动物常见的季节性洄游模式；日本太平洋沿岸个体的下潜深度大于日本海个体。这些水平与垂直移动模式被认为与其主要摄食底层鱼类和中深层头足类的摄食生态有关，太平洋群体栖息于水深1000–3000 m的大陆坡水域，日本海栖息水域相对较浅。
-
-标签：综合/其他、鲸豚与海兽、北太平洋]]></description>
-      <category>综合/其他</category>
-      <category>鲸豚与海兽</category>
-      <category>北太平洋</category>
-    </item>
-    <item>
-      <title>Community-Based Fisheries Management: A Case Study of Sonatola Kaikkardair Beel, Sunamganj, Bangladesh</title>
-      <link>https://doi.org/10.9734/ajfar/2026/v28i111192</link>
-      <guid isPermaLink="false">10.9734/ajfar/2026/v28i111192</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Asian Journal of Fisheries and Aquatic Research · 2026-11-28
-
-孟加拉国Sunamganj地区Sonatola Kaikkardair Beel（雨季61 ha、旱季40 ha）的社区渔业管理（CBFM）案例显示，2023年全年调查记录到19科37种鱼类、4类非传统水生生物和5种水生大型植物，其中12种本地鱼（32.4%）属IUCN孟加拉国2015年受威胁等级（2种极危、5种濒危、5种易危），4种（10.8%）近危。建立0.60 ha庇护所（占旱季面积1.5%）后，年鱼产量从3,020 kg增至7,300 kg（+141.7%），单位面积产量由49升至120 kg ha⁻¹，但绝对产量仍比同类庇护所支持的beel低1.4–9.3倍，归因于连接Noya Surma河的500 m通道淤塞及庇护所面积过小。价值链分析显示四级中间商结构每100 kg净获利Tk 2,200（占总毛利48.9%），压缩了初级渔民收益；Beel User Groups虽取代了排他性租赁，但缺乏跨群体联合会且存在精英俘获风险。恢复河流连通性、扩大庇护所面积和建立渔民主导的营销合作社是实现可持续结果的必要条件。
-
-标签：经济与社会政策、保护与恢复、种群评估与管理、印度洋与南亚]]></description>
-      <category>经济与社会政策</category>
-      <category>保护与恢复</category>
-      <category>种群评估与管理</category>
-      <category>印度洋与南亚</category>
-    </item>
-    <item>
-      <title>Using Modeled Subsurface Ocean Temperature Hindcasts in Fisheries Science Applications</title>
-      <link>https://doi.org/10.1111/fog.70097</link>
-      <guid isPermaLink="false">10.1111/fog.70097</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Oceanography · 2026-11-28
-
-以阿拉斯加三个大型海洋生态系统（东白令海、阿留申群岛、阿拉斯加湾）三项渔业独立调查获取的温度-深度剖面，评估HYCOM全球海洋模型次表层温度hindcast的精度，并用空间分块10折交叉验证筛选加入时空协变量的偏差校正模型。HYCOM能合理模拟垂直、空间、季节（5–9月）和年际温度格局，但存在偏差和不精确，偏差校正后明显改善。三个案例（阿拉斯加湾日底层温度指数、白令海冷池指标、太平洋鳕geolocation模型）比较了原始与校正hindcast的适用性，表明在观测稀疏的大区域整合多套次表层温度观测是使用模型输出前进行验证的有效途径。
-
-标签：综合/其他、北太平洋]]></description>
-      <category>综合/其他</category>
-      <category>北太平洋</category>
-    </item>
-    <item>
-      <title>Sustainability of artisanal fisheries in Guarapari, Espírito Santo, southeastern Brazil: An evaluation based on the MESMIS</title>
-      <link>https://doi.org/10.20950/1678-2305/bip.2026.52.e938</link>
-      <guid isPermaLink="false">10.20950/1678-2305/bip.2026.52.e938</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Boletim do Instituto de Pesca · 2026-11-28
-
-基于巴西东南部Guarapari手工渔业的102份民族志访谈与参与式观察，采用MESMIS方法从社会、经济与生态指标评估其可持续性。受访者均为男性（28–70岁）、受教育程度低、从业14–60年，多数指标处于低可持续水平。渔民认为过度捕捞、海洋污染、使用破坏性渔具、不遵守禁渔期、缺乏公共政策及利益相关方沟通不足导致渔业不可持续；结果可为公共管理者与传统渔村开展渔业可持续性评估提供集体行动建议。
-
-标签：经济与社会政策、南美海域]]></description>
-      <category>经济与社会政策</category>
-      <category>南美海域</category>
-    </item>
-    <item>
-      <title>Performance of a Pilot IBC-Based Recirculating Aquaculture System for Nursing Nile Tilapia (Oreochromis niloticus) Fingerlings during the Cold Dry Season in Zambia</title>
-      <link>https://doi.org/10.9734/ajfar/2026/v28i111194</link>
-      <guid isPermaLink="false">10.9734/ajfar/2026/v28i111194</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Asian Journal of Fisheries and Aquatic Research · 2026-11-28
-
-在赞比亚冷旱季用8套IBC模块化RAS（1000 L养殖桶＋120 L砾石-聚氨酯泡沫上流式滤器＋22 W潜水泵）开展尼罗罗非鱼苗种培育试验，放养密度设50、100、150、200尾/桶（55.6–222.2尾/m³）。水温23.09–23.35 ℃、DO 5.21–5.25 mg/L、pH 7.28–7.60；滤器进水TAN 0.24–0.50 mg/L、出水0.11–0.21 mg/L，亚硝酸盐进水0.83–1.27 mg/L、出水0.29–0.54 mg/L，TAN与亚硝酸盐单次表观去除率分别为31.14%–57.69%和26.67%–75.00%且处理间无显著差异。200尾/桶组存活率96.0%、终末生物量密度2.99 kg/m³，Fulton条件因子1.65–1.67；但一个150尾/桶单元在生物滤器启动期第28天全部死亡，提示放养前需充分熟化生物滤器并进一步重复验证运行可靠性。
-
-标签：水产养殖、种群评估与管理、罗非鱼类]]></description>
-      <category>水产养殖</category>
-      <category>种群评估与管理</category>
-      <category>罗非鱼类</category>
-    </item>
-    <item>
-      <title>Fermentation-based aquafeeds: a critical review of nutritional enhancement, gut health modulation, and sustainable fishmeal replacement in aquaculture</title>
-      <link>https://doi.org/10.1007/s10499-026-02762-1</link>
-      <guid isPermaLink="false">10.1007/s10499-026-02762-1</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Aquaculture International · 2026-11-28
-
-
-
-标签：营养与饲料、水产养殖、综述与元分析]]></description>
-      <category>营养与饲料</category>
-      <category>水产养殖</category>
-      <category>综述与元分析</category>
-    </item>
-    <item>
-      <title>RAMAD: From LLM-Assisted Experimental Design to Physics-Motivated Modeling of Low-SNR SERS Analysis for Aquaculture Drug Detection</title>
-      <link>https://doi.org/10.1021/acs.analchem.6c02156</link>
-      <guid isPermaLink="false">10.1021/acs.analchem.6c02156</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Analytical Chemistry · 2026-11-28
-
-针对水产养殖药物残留SERS检测中低信噪比、复杂基质弱信号及纯数据驱动模型可解释性不足的问题，构建了LLM辅助、知识引导的RAMAD框架，将局部检索增强知识库与任务专用大语言模型结合，用于文献支撑的工作流规划、谱图解析与实验优化。为缓解高质量训练数据稀缺，提出物理驱动的非线性Mixup策略（NLMixup），引入浓度依赖光谱变化与混合光谱约束以提升合成谱的物理合理性，并开发双任务卷积全局注意力网络（CGANet）同步实现药物识别与浓度预测。该框架在特征峰肉眼难以分辨的低浓度区间改善了多组分分类与浓度预测性能，表明LLM辅助工作流设计与物理驱动建模可在低SNR条件下增强SERS残留分析能力。
-
-标签：水产养殖]]></description>
-      <category>水产养殖</category>
-    </item>
-    <item>
-      <title>Nanobubble and Oxygen Nanotechnology in Recirculating Aquaculture Systems: Mechanisms, Performance, Biosecurity and Sustainability Implications</title>
-      <link>https://doi.org/10.9734/jabb/2026/v29i124741</link>
-      <guid isPermaLink="false">10.9734/jabb/2026/v29i124741</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Advances in Biology & Biotechnology · 2026-11-28
-
-循环水养殖系统（RAS）需可靠供氧、有效脱氮和稳定生物安全管理；该综述梳理了氧气与臭氧纳米气泡的理化机制、生成方式、气液传质行为及其对养殖性能和系统运行的影响。纳米气泡尺寸小、悬浮时间长、气液界面面积大，可能优于常规曝气，但性能取决于发生器设计与运行条件；鱼类和甲壳类研究显示其与溶解氧、生长、饲料利用、应激反应及微生物群落变化相关，臭氧纳米气泡还报道有抑菌和改善水质作用，曝气研究亦提示对硝化和生物过滤的潜在益处。然而证据在实验设计、暴露时长、物种和规模上差异较大，氧过饱和可能引发氧化应激或气泡病，臭氧不当暴露可能损害动物健康与有益微生物活性，商业改善效果因缺乏独立全系统能耗与经济评估而需谨慎解读；综述强调按物种给药、气体饱和度监测、规范气泡特性报告及与成熟技术的严格比较，纳米气泡在进一步代表性生产验证后有望成为RAS综合管理的潜在组成部分。
-
-标签：水产养殖、综述与元分析]]></description>
-      <category>水产养殖</category>
-      <category>综述与元分析</category>
-    </item>
-    <item>
-      <title>Breaking bad: assessing surveillance and management site prioritisation strategies to sever pest and pathogen connections in marine aquaculture</title>
-      <link>https://doi.org/10.3391/mbi.2026.17.4.09</link>
-      <guid isPermaLink="false">10.3391/mbi.2026.17.4.09</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Management of Biological Invasions · 2026-11-28
-
-基于高分辨率水动力模型与粒子追踪，刻画养殖区间“不良”扩散连接（入侵有害生物或病原传播），并按目标物种扩散时间对站点重要性排序以切断传播路径。对扩散距离较远的物种，针对战略站点管理可使网络碎片化程度提升逾100%，但效果取决于受管理站点比例。多物种（均衡）优先排序可同时改善目标与非目标物种的网络碎片化指标，在相同管理站点数下提升生物安全韧性。
-
-标签：疾病与免疫、水产养殖、生物学与生理]]></description>
-      <category>疾病与免疫</category>
-      <category>水产养殖</category>
-      <category>生物学与生理</category>
-    </item>
-    <item>
-      <title>Haplotype-resolved chromosome-level genomes of the fish Megaleporinus macrocephalus and Leporinus friderici (Teleostei, Characoidei) obtained via trio binning of an interspecific hybrid</title>
-      <link>https://doi.org/10.1038/s41597-026-08957-8</link>
-      <guid isPermaLink="false">10.1038/s41597-026-08957-8</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Scientific Data · 2026-11-28
-
-针对新热带淡水鱼类高质量基因组资源匮乏的问题，通过种间F1杂交（M. macrocephalus × L. friderici）结合trio binning策略，整合PacBio HiFi长读长、Hi-C、双亲Illumina短读长及RNA-seq数据，采用hifiasm组装并经HapHiC挂载至染色体水平、Juicebox人工校正，获得两种脂鲤科鱼类的单倍型解析染色体级基因组。两个组装均含27条染色体（M. macrocephalus包含定相的Z染色体），BUSCO完整度>96%、碱基准确度QV>56，分别预测27,462（L. friderici）和27,894（M. macrocephalus）个蛋白编码基因。该资源可用于基因组演化、性染色体分化、群体基因组学及新热带淡水鱼类遗传改良等应用研究。
-
-标签：遗传与基因组、淡水与湖泊河流]]></description>
-      <category>遗传与基因组</category>
-      <category>淡水与湖泊河流</category>
-    </item>
-    <item>
-      <title>Seasonal and Spatial Variability of Metals and Metalloids in Commercial Pelagic Fish from the Northeastern Mediterranean: Selenium-Mercury Balance and Consumer Health Risk Assessment</title>
-      <link>https://doi.org/10.1007/s12011-026-05363-4</link>
-      <guid isPermaLink="false">10.1007/s12011-026-05363-4</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Biological Trace Element Research · 2026-11-28
-
-
-
-标签：污染与毒理、经济与社会政策、地中海与黑海]]></description>
-      <category>污染与毒理</category>
-      <category>经济与社会政策</category>
-      <category>地中海与黑海</category>
-    </item>
-    <item>
-      <title>Phytochemical characterization, behavioral and electrophysiological evaluation of the anesthetic effects of Cedrus atlantica essential oil in fish</title>
-      <link>https://doi.org/10.1007/s11696-026-06146-w</link>
-      <guid isPermaLink="false">10.1007/s11696-026-06146-w</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Chemical Papers · 2026-11-28
-
-以GC–MS分析大西洋雪松（Cedrus atlantica）精油（CAEO）成分，主要成分为β-himachalene（32.3%）、α-himachalene（16.0%）和γ-himachalene（11.1%）；将亚马逊经济鱼种 tambaqui（Colossoma macropomum）短时浸浴于192–384 mg L⁻¹ CAEO，同步评估麻醉诱导与恢复、肌电、心电及血糖。CAEO引起浓度依赖的快速麻醉与肌肉松弛，暴露期肌电活动显著抑制，心电显示心动过缓及心动间期延长；转入清水后姿势反射恢复，但10 min恢复期内心率仍低于对照（高浓度尤甚），提示心脏功能仅部分恢复。血糖在低、中浓度下稳定，384 mg L⁻¹时轻度升高，提示最高浓度存在轻度代谢应激。CAEO具可逆行为学麻醉效应，是热带水产操作与福利管理中颇具潜力的天然麻醉剂候选，但心脏恢复不完全值得关注。
-
-标签：生物学与生理、水产养殖、南美海域]]></description>
-      <category>生物学与生理</category>
-      <category>水产养殖</category>
-      <category>南美海域</category>
-    </item>
-    <item>
-      <title>Effect of Feeding Commercial Diet and Its Combination with Fish Meal and Shrimp Head Meal on Growth of Eel ( Anguilla sp . )</title>
-      <link>https://doi.org/10.29303/jfh.v6i4.12276</link>
-      <guid isPermaLink="false">10.29303/jfh.v6i4.12276</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Health · 2026-11-28
-
-60天饲养试验比较商品饲料及分别与鱼粉、虾头粉按50:50搭配对鳗鲡（Anguilla sp.）生长的影响：50%商品饲料+50%鱼粉组绝对生长（373.33±21.73 g）、特定生长率（0.82±0.3%）最高，饲料系数（FCR）最低（2.67±0.93）；100%商品饲料组次之，50%商品饲料+50%虾头粉组最差。方差分析显示各处理在绝对生长、特定生长率和FCR上差异显著（P<0.05）。
-
-标签：水产养殖、营养与饲料、鳗鲡与鲟类、虾类]]></description>
-      <category>水产养殖</category>
-      <category>营养与饲料</category>
-      <category>鳗鲡与鲟类</category>
-      <category>虾类</category>
-    </item>
-    <item>
-      <title>Kelp-Mediated Parasite Removal by Forage Fish</title>
-      <link>https://doi.org/10.1002/ece3.74809</link>
-      <guid isPermaLink="false">10.1002/ece3.74809</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Ecology and Evolution · 2026-11-28
-
-在华盛顿州通过浮潜视频记录到太平洋鲱（Clupea pallasii）在活体公牛海带（Nereocystis luetkeana）等基质上摩擦身体共312次，摩擦部位集中于海虱（Caligus clemensi）附着处，并记录到1次成功去除海虱。该行为提示这种基础性饵料鱼可能利用出生后育幼生境中的天然结构清除体外寄生虫，为海洋鱼类通过行为清除寄生虫提供了罕见证据，也表明海带林对其栖息和访客鱼类具有额外支持作用。
-
-标签：疾病与免疫、饵料鱼类、藻类与海藻]]></description>
-      <category>疾病与免疫</category>
-      <category>饵料鱼类</category>
-      <category>藻类与海藻</category>
-    </item>
-    <item>
-      <title>Ultraviolet Irradiation as an Alternative to Formalin Inactivation for Viral Hemorrhagic Septicemia Virus Vaccine Development in Olive Flounder ( Paralichthys olivaceus )</title>
-      <link>https://doi.org/10.1111/jfd.70333</link>
-      <guid isPermaLink="false">10.1111/jfd.70333</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Diseases · 2026-11-28
-
-以牙鲆（Paralichthys olivaceus）为对象，比较甲醛灭活疫苗（FKC）、单周期糖蛋白基因缺失病毒（rVHSV-ΔG）及紫外（UV）处理VHSV疫苗（0.45与1.12 mJ/cm²，分别制备复制受限减毒与灭活疫苗）的免疫保护效果。体内免疫与攻毒试验显示，两种UV疫苗的保护率均显著高于FKC，其中UV减毒组存活率最高，UV灭活组亦具较强保护，而FKC组存活率明显偏低。UV疫苗诱导的VHSV特异性抗体水平高于FKC且与存活率相关；UV灭活疫苗免疫后5周脾脏未检出病毒基因组RNA，初步支持其生物安全性。结果表明UV照射可作为常规甲醛灭活的可实践替代方案用于牙鲆VHSV疫苗开发。
-
-标签：疾病与免疫、鲆鲽类]]></description>
-      <category>疾病与免疫</category>
-      <category>鲆鲽类</category>
-    </item>
-    <item>
-      <title>Turning fish waste into plant fuel: Microbial redox-driven mineralization unlocks essential plant nutrients for aquaponic systems</title>
-      <link>https://doi.org/10.1093/jambio/lxag294</link>
-      <guid isPermaLink="false">10.1093/jambio/lxag294</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Applied Microbiology · 2026-11-28
-
-在两项独立批次实验中，对淡水鱼污泥设置不同氧化还原、pH 和碳供给条件，用 ICP-MS 定量元素释放并以 16S rRNA 基因测序解析菌群动态。养分再活化更多取决于氧化还原状态、碳可利用性与微生物群落重构的交互作用，而非初始 pH；好氧下加碳抑制元素释放，厌氧下加碳则促进酸化、提高电导率并选择性释放 Ca、Mg、P、Fe、Mn，伴随发酵类群富集，最高碳负荷下 Sporolactobacillus 占优。加碳厌氧矿化可作为从鱼污泥中选择性回收养分、连通 aquaponic 系统中固相与溶解相养分库的可控微生物途径。
-
-标签：水产养殖、营养与饲料、疾病与免疫、淡水与湖泊河流]]></description>
-      <category>水产养殖</category>
-      <category>营养与饲料</category>
-      <category>疾病与免疫</category>
-      <category>淡水与湖泊河流</category>
-    </item>
-    <item>
-      <title>Assessing the vulnerability of target and bycatch species in artisanal surface and bottom gillnet fisheries off the Southwestern Atlantic</title>
-      <link>https://doi.org/10.1016/j.fishres.2026.107925</link>
-      <guid isPermaLink="false">10.1016/j.fishres.2026.107925</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Research · 2026-11-28
-
-
-
-标签：捕捞技术与兼捕、经济与社会政策]]></description>
-      <category>捕捞技术与兼捕</category>
-      <category>经济与社会政策</category>
-    </item>
-    <item>
-      <title>Genotoxicity of Natural and Synthetic Microparticles in Fish</title>
-      <link>https://doi.org/10.1134/s0032945226601119</link>
-      <guid isPermaLink="false">10.1134/s0032945226601119</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Ichthyology · 2026-11-27
-
-以一年生鳉鱼（Nothobranchius rachovii）为对象，在实验室控制条件下急性（96 h）和慢性（60天）暴露于聚丙烯、聚己二酰己二胺和角蛋白微粒（1、10、100 mg/L），通过肾细胞染色体畸变分析和肝细胞碱性彗星试验评估遗传毒性。结果显示，在低环境相关浓度下角蛋白微粒的遗传毒性可能低于两种合成聚合物，但在高负荷下可产生相似的断裂效应。研究强调细胞遗传学与彗星试验终点联合应用于聚合物微粒生态毒理学评估的价值。
-
-标签：污染与毒理]]></description>
-      <category>污染与毒理</category>
-    </item>
-    <item>
-      <title>Microplastic Pollution Level Assessment in Commercial Fish and its Consequences for Environmental Security and Food Supply</title>
-      <link>https://doi.org/10.1134/s0032945226601053</link>
-      <guid isPermaLink="false">10.1134/s0032945226601053</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Ichthyology · 2026-11-27
-
-评估了商品鱼中微塑料污染水平及其对环境安全与食品供应的意义，梳理了微塑料在鱼体内积累的成因、进入水体的途径及鱼体微塑料分析方法，并给出相关实验结果。强调需制定标准并实现微塑料分析流程自动化以提高诊断准确性，同时论证了监测水生生态系统状况和提升公众对微塑料潜在威胁认知的重要性。
-
-标签：污染与毒理]]></description>
-      <category>污染与毒理</category>
-    </item>
-    <item>
-      <title>Risk Factors For Respiratory Complaints Among Traditional Fish-Smoking Workers in Kotamobagu City Markets</title>
-      <link>https://doi.org/10.62710/3cjaja16</link>
-      <guid isPermaLink="false">10.62710/3cjaja16</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Public Health Journal · 2026-11-27
-
-Kotamobagu市三个市场47名传统熏鱼工人横断面调查显示，63.8%报告呼吸道症状；年龄>40岁、工龄>5年、未使用个人防护装备及呼吸道疾病史与症状显著相关，多因素分析中呼吸道疾病史为最主要因素（OR约8倍），未用防护装备次之；每日工作>8小时呈意外反向关联，作者归因于健康工人效应与暴露时间测量误差，不应解读为保护作用。建议推广规范口罩、改善熏制场所通风并对高龄及有呼吸道病史者定期体检。
-
-标签：加工品质与食品、经济与社会政策、疾病与免疫]]></description>
-      <category>加工品质与食品</category>
-      <category>经济与社会政策</category>
-      <category>疾病与免疫</category>
-    </item>
-    <item>
-      <title>Microplastics in the Gills of Fish from the Northern Part of Lake Ladoga as a Potential Indicator of Water Body Pollution</title>
-      <link>https://doi.org/10.1134/s0032945226601065</link>
-      <guid isPermaLink="false">10.1134/s0032945226601065</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Ichthyology · 2026-11-27
-
-拉多加湖北部四种摄食类型与栖息生境不同的淡水鱼（Osmerus eperlanus、Rutilus rutilus、Perca fluviatilis、Abramis brama）鳃部微塑料含量存在种间差异，R. rutilus 与 A. brama 高于 O. eperlanus 与 P. fluviatilis，提示摄食类型和栖息生境影响鳃部颗粒滞留。底栖—中上层及沿岸鱼类可能比远洋种类更易在鳃部累积微塑料；掠食性 P. fluviatilis 含量最低，可能与其鳃部结构特征有关。微塑料含量与鱼体形态测量特征及采样点空间分布均无显著相关。
-
-标签：污染与毒理、捕捞技术与兼捕、生态与栖息地]]></description>
-      <category>污染与毒理</category>
-      <category>捕捞技术与兼捕</category>
-      <category>生态与栖息地</category>
-    </item>
-    <item>
-      <title>Long-term genetic assessment of Portunus trituberculatus stock enhancement in the Northern Bohai Sea</title>
-      <link>https://doi.org/10.3389/fmars.2026.1987251</link>
-      <guid isPermaLink="false">10.3389/fmars.2026.1987251</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Marine Science · 2026-11-27
-
-基于6个高多态微卫星位点对2021年营口沿海放流三疣梭子蟹进行亲权鉴定，在532尾调查个体中回捕12尾放流个体，回捕贡献率为2.26%。2014—2021年营口、盘锦和长兴岛12个种群2731尾个体的基因型分析显示各种群遗传多样性总体较高，但放流种群在序贯Bonferroni校正后期望杂合度（He）、无偏期望杂合度（uHe）和等位基因丰富度（Ar）均下降，66个种群对中50对呈中等但显著的遗传分化（Fst=0.050–0.106）。与营口相比，放流规模更大的盘锦种群有效种群大小（Ne）明显降低且时间遗传分化加剧，提示渤海北部三疣梭子蟹高强度增殖放流存在长期遗传风险，需长期遗传监测以优化放流策略并缓解潜在的Ryman–Laikre效应。
-
-标签：遗传与基因组、种群评估与管理、水产养殖、蟹类、渤海]]></description>
-      <category>遗传与基因组</category>
-      <category>种群评估与管理</category>
-      <category>水产养殖</category>
-      <category>蟹类</category>
-      <category>渤海</category>
-    </item>
-    <item>
-      <title>Evaluating Non-Native Piscivorous Fish Removal in a Large Water Diversion Forebay: A Synthesis of Piscivore Catch Rates, Prey Survival, and Bioenergetics Modeling</title>
-      <link>https://doi.org/10.1111/fme.70140</link>
-      <guid isPermaLink="false">10.1111/fme.70140</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Management and Ecology · 2026-11-27
-
-在8.9 km²引水前池中，连续8年移除113,072尾非本地食鱼鱼（条纹鲈、黑鲈、鲶类）后，未发现捕食者捕获率持续下降或标记鲑鳟存活率提高的证据。事后生物能量学模型显示，仅靠移除条纹鲈几乎无法满足“前池通过期间幼鲑死亡率不超过40%”的监管要求；在可实现条件下，年均移除强度至少需达到实际实施的4倍。结果表明，满足该监管要求需将大幅提高的移除力度纳入综合捕食者管理策略。
-
-标签：综述与元分析、鲑鳟鱼类]]></description>
-      <category>综述与元分析</category>
-      <category>鲑鳟鱼类</category>
-    </item>
-    <item>
-      <title>Research Advances in Effects of River Connectivity Variations on Fish Habitat Suitability</title>
-      <link>https://doi.org/10.3390/w18232972</link>
-      <guid isPermaLink="false">10.3390/w18232972</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Water · 2026-11-27
-
-河流连通性变化通过流量、流速、水温、水位（水深）、泥沙（底质）和溶解气体含量等物理栖息地因子影响鱼类栖息地适宜性，综述揭示了"水文水动力过程改变—物理栖息地因子响应—鱼类栖息地适宜性变化"的因果—过程—效应反馈链。为改进栖息地保护与修复，提出三个优先研究方向：阐明耦合环境条件下物理栖息地因子间的机制性相互作用、提升栖息地动态与生态响应的多尺度实时同步监测、将不确定性与滞后效应纳入水动力—生态耦合模型以提高预测能力。
-
-标签：生态与栖息地、保护与恢复、综述与元分析]]></description>
-      <category>生态与栖息地</category>
-      <category>保护与恢复</category>
-      <category>综述与元分析</category>
-    </item>
-    <item>
-      <title>Dynamic carrying capacity and real-time early warning systems for tuna aquaculture under thermal stress</title>
-      <link>https://doi.org/10.3389/fmars.2026.1980709</link>
-      <guid isPermaLink="false">10.3389/fmars.2026.1980709</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Marine Science · 2026-11-27
-
-针对封闭型地中海金枪鱼海湾缺乏经验证的预警系统，研究以Gerence湾和Sığacık湾5个养殖场为对象，将4.2 km Copernicus再分析、1 km卫星海表温度分析与2025—2026年现场记录（养殖场日志、网箱高频探头、潜水温度剖面）结合评估。再分析产品将内湾视为陆地、最近有效网格距Gerence养殖场7–11 km且在两湾网箱处系统性偏冷，卫星分析则覆盖全部养殖场并紧密跟踪2026年现场记录，揭示出再分析无法识别的内湾暖梯度。基于文献的乳球菌病阈值在每个夏季均被超过，单纯阈值警报无时间信息；积温显示Gerence相对Sığacık存在小幅但一致的超出，但2025年夏季并非异常，更暖的2023、2024年夏季亦未发生大规模死亡，温度因而只是允许性背景而非充分触发因素，且仅现场探头检测到养殖场溶氧下降。据此提出分层决策支持框架，将网箱深度温度与溶氧监测同养殖场管理记录整合用于预警，并指出仅靠再分析产品不足以支撑封闭海湾预警。
-
-标签：气候变化与环境、水产养殖、金枪鱼与鲭类、地中海与黑海]]></description>
-      <category>气候变化与环境</category>
-      <category>水产养殖</category>
-      <category>金枪鱼与鲭类</category>
-      <category>地中海与黑海</category>
     </item>
   </channel>
 </rss>
