@@ -5,8 +5,61 @@
     <link>https://fc-han.github.io/fishery-paper/</link>
     <description>每天自动抓取渔业 / 水产 / 海洋领域新论文，AI 中文速览 + 多维标签</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://fc-han.github.io/fishery-paper/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Length-Weight Relationships of Eight Freshwater Fish Species from Büyük Akgöl, Türkiye</title>
+      <link>https://doi.org/10.58626/memba.2084209</link>
+      <guid isPermaLink="false">10.58626/memba.2084209</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Memba Su Bilimleri Dergisi · 2026-12-20
+
+基于土耳其Büyük Akgöl商业渔民2025年2月至2026年1月使用40–80 mm网目刺网捕获的1000尾标本，测定了8种淡水鱼的全长–体重关系（W = aTLᵇ），并用双尾t检验将异速生长系数b与理论值3比较。b值范围为2.619（Blicca bjoerkna）至3.074（Perca fluviatilis），R²为0.903–0.979。B. bjoerkna、Carassius gibelio、Cyprinus carpio和Scardinius erythrophthalmus呈显著负异速生长，Silurus glanis、Esox lucius、P. fluviatilis和Tinca tinca的生长模式与等速生长一致。结果为该湖后续渔业调查、生物量估算和可持续渔业管理提供了基础参考数据。
+
+标签：生物学与生理、淡水与湖泊河流]]></description>
+      <category>生物学与生理</category>
+      <category>淡水与湖泊河流</category>
+    </item>
+    <item>
+      <title>Isolation and Genome Characterization of an Anguillid Herpesvirus 1 Isolate From Diseased American Eel ( Anguilla rostrata )</title>
+      <link>https://doi.org/10.1111/jfd.70342</link>
+      <guid isPermaLink="false">10.1111/jfd.70342</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Fish Diseases · 2026-12-20
+
+从中国福建宁德患病美洲鳗鲡（Anguilla rostrata）中分离到一株新的鳗鲡疱疹病毒1型（AngHV-1）分离株AngHV-1-NF，全基因组测序显示其基因组为247,347 bp、GC含量42.45%、预测167个编码序列。系统发育与平均核苷酸一致性分析确认其属于AngHV-1谱系，与代表性分离株核苷酸一致性超过98%。比较基因组分析检出1476个单核苷酸多态性，其中92.0%位于编码区、约三分之二为非同义突变，且分布不均，提示在整体保守的基因组中存在局部蛋白编码分化；膜相关蛋白基因的序列变异性高于衣壳蛋白和酶相关基因，其中编码推测刺突样膜蛋白的ORF67变异最大，并在分子动力学模拟中表现出分离株特异性差异。膜相关蛋白（尤其ORF67）的高变异性提示其可能参与病毒—宿主互作与病毒侵入，为AngHV-1抗病毒研究提供了基因组资源基础。
+
+标签：疾病与免疫、遗传与基因组、鳗鲡与鲟类]]></description>
+      <category>疾病与免疫</category>
+      <category>遗传与基因组</category>
+      <category>鳗鲡与鲟类</category>
+    </item>
+    <item>
+      <title>Development of Duplex Real-Time Fluorescent Quantitative PCR for Trypanosoma spp. and Miamiensis avidus Detection in Larimichthys crocea</title>
+      <link>https://doi.org/10.1111/jfd.70347</link>
+      <guid isPermaLink="false">10.1111/jfd.70347</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Fish Diseases · 2026-12-20
+
+针对大黄鱼（Larimichthys crocea）锥虫（Trypanosoma spp.）与贪食迈阿密虫（Miamiensis avidus）缺乏同步检测方法的问题，建立了双通道 TaqMan qPCR，分别以 18S rRNA 基因（Cy5）和 ITS2 基因（FAM）为靶标。标准曲线线性良好（R² > 0.99），扩增效率分别为 107% 和 114%，对 9 种常见病原无交叉反应，质粒检测限为 135 与 32 copies/μL，鳃匀浆基质中分别为 50 个虫体/50 mg 与 10 个细胞/50 mg 组织，批内与批间 Cq 变异系数均低于 2.5%。应用于 2023 年福建宁德三都澳发病养殖场的 97 份鳃样本，锥虫载量于 4 月达峰（> 70 copies/ng）并与发病高峰吻合，而 M. avidus 载量维持低水平。
+
+标签：疾病与免疫、黄鱼与石首鱼类]]></description>
+      <category>疾病与免疫</category>
+      <category>黄鱼与石首鱼类</category>
+    </item>
+    <item>
+      <title>Establishment and Characterization of a Snout Cell Line From Pseudorasbora interrupta and Its Application in Bacterial Infection and Heavy Metal Toxicity</title>
+      <link>https://doi.org/10.1111/jfd.70344</link>
+      <guid isPermaLink="false">10.1111/jfd.70344</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Fish Diseases · 2026-12-20
+
+从Pseudorasbora interrupta吻端组织建立了连续细胞系PIS，在含10%胎牛血清的DMEM/F12、28°C条件下已稳定传代130代以上，呈典型上皮样形态，染色体众数为2n=50，并经COI基因测序确认种属。嗜水气单胞菌（Aeromonas hydrophila）感染诱导典型细胞病变效应，并引起模式识别受体（nod1）、炎症信号（nfkb1、tnfa、il1b、il6）及干扰素信号（irf3、irf7、stat1a）相关基因的动态转录重编程。Cu²⁺暴露导致细胞毒性与胞内ROS升高，伴随氧化应激（sod、cat）、凋亡（casp3a）和干扰素应答（isg20）基因表达改变；EGFP转染证实该细胞可用于外源基因表达。这是该物种首个吻端来源细胞系，为研究其细菌感染先天免疫与环境胁迫响应提供了可控的体外模型。
+
+标签：疾病与免疫、污染与毒理]]></description>
+      <category>疾病与免疫</category>
+      <category>污染与毒理</category>
+    </item>
     <item>
       <title>Climate Resilience in Fisheries: Global Evidence Gaps and a Research Agenda for Nigeria</title>
       <link>https://doi.org/10.59120/drj.v17i4.677</link>
@@ -63,6 +116,31 @@
 标签：疾病与免疫、鲤科鱼类、淡水与湖泊河流]]></description>
       <category>疾病与免疫</category>
       <category>鲤科鱼类</category>
+      <category>淡水与湖泊河流</category>
+    </item>
+    <item>
+      <title>Protein evolutionary trajectory determines species-sensitivity to synthetic glucocorticoid drugs in fish</title>
+      <link>https://doi.org/10.1038/s44454-026-00090-w</link>
+      <guid isPermaLink="false">10.1038/s44454-026-00090-w</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[npj Emerging Contaminants · 2026-12-19
+
+通过结合祖先蛋白复活与现存物种测试的进化方法，测定了10种合成糖皮质激素对鱼类GR1和GR2的77个EC50值，并整合25个非鱼类GR EC50、化学描述符及结合亲和力数据，构建了基于MARS的预测模型。模型纳入配体结合域物种特异性突变及关键分支特征（183I/F突变与90Q取向），对GC/GR EC50的预测精度达R²=0.85。该模型识别出河鲈（Perca fluviatilis）GR为最敏感受体，为基于进化的预测性风险评估提供了框架。
+
+标签：综合/其他]]></description>
+      <category>综合/其他</category>
+    </item>
+    <item>
+      <title>Multi-Fishes Habitat Hotspots Derived From Distribution Models in a Large Lake Using a Decade of Tracking Data</title>
+      <link>https://doi.org/10.1111/faf.70124</link>
+      <guid isPermaLink="false">10.1111/faf.70124</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fish and Fisheries · 2026-12-19
+
+基于安大略湖2010—2021年超过900万条声学遥测定位数据（涵盖19种捕食性鱼类与大型饵料鱼类）并结合环境数据，量化并刻画了鱼类栖息地热点（hotspots）的范围与季节变化。热点更多分布于湖泊西半部，沿近岸—离岸生态过渡带（ecotone）分布，表明该过渡带通过边缘效应提升了物种丰富度。热点分布跨季节总体一致，变化表现为面积的收缩与扩张而非位置迁移；水深、礁体结构、相对暴露指数、底质类型和底层水文方向是描述热点的最佳环境变量，揭示出湖内空间连续的区域，其在气候波动下可能发生热点转移。这些高物种丰富度、具季节重要性的关键区域及其环境特征可为管理、保护与修复的优先区划定提供依据，以连接不同但相互关联的鱼类群落。
+
+标签：生态与栖息地、淡水与湖泊河流]]></description>
+      <category>生态与栖息地</category>
       <category>淡水与湖泊河流</category>
     </item>
     <item>
@@ -417,7 +495,7 @@ Long non-coding RNAs fulfill various cellular functions. These include the remod
       <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
       <description><![CDATA[Journal of Palestine Studies · 2026-12-18
 
-
+This collection of eight essays emerges from a 2025 workshop that brought together scholars and writers from across Bilad al-Sham to share future visions of their region liberated from Zionism.
 
 标签：综合/其他]]></description>
       <category>综合/其他</category>
@@ -1009,84 +1087,6 @@ BBNJ协定旨在加强国家管辖范围以外区域（含公海）海洋生物�
       <category>捕捞技术与兼捕</category>
       <category>金枪鱼与鲭类</category>
       <category>鲨鱼与鳐类</category>
-    </item>
-    <item>
-      <title>Bioactive polyphenols from two-stage fermented olive waste cake: a novel feed additive for improving immune response and disease resistance in Litopenaeus vannamei</title>
-      <link>https://doi.org/10.1007/s12562-026-02066-6</link>
-      <guid isPermaLink="false">10.1007/s12562-026-02066-6</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Science · 2026-12-16
-
-
-
-标签：疾病与免疫、营养与饲料、虾类]]></description>
-      <category>疾病与免疫</category>
-      <category>营养与饲料</category>
-      <category>虾类</category>
-    </item>
-    <item>
-      <title>Video-based description of mating behavior in the giant Pacific octopus Enteroctopus dofleini in captivity in Japan</title>
-      <link>https://doi.org/10.1007/s12562-026-02063-9</link>
-      <guid isPermaLink="false">10.1007/s12562-026-02063-9</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Fisheries Science · 2026-12-16
-
-
-
-标签：综合/其他、头足类]]></description>
-      <category>综合/其他</category>
-      <category>头足类</category>
-    </item>
-    <item>
-      <title>First in situ observation and range extension of the brown stingray Bathytoshia lata (Garman, 1880) in deep waters off Rapa Nui</title>
-      <link>https://doi.org/10.1111/jfb.70760</link>
-      <guid isPermaLink="false">10.1111/jfb.70760</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Biology · 2026-12-16
-
-2024年3月14日在拉帕努伊（复活节岛）附近深水区原位记录到一尾成熟雌性褐魟 Bathytoshia lata，为该物种在拉帕努伊及智利管辖水域的首次记录。此次观测扩展了该种在东南太平洋的已知分布范围，补充了拉帕努伊了解甚少的鳐类（batoid）区系资料，并凸显了这一偏远孤立生态区深水生态系统的生态学意义。
-
-标签：综合/其他]]></description>
-      <category>综合/其他</category>
-    </item>
-    <item>
-      <title>Adaptive radiation along ecological and morphological lines of least resistance in Cyprinodon pupfishes</title>
-      <link>https://doi.org/10.1111/jfb.70756</link>
-      <guid isPermaLink="false">10.1111/jfb.70756</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Biology · 2026-12-16
-
-以加勒比地区两个独立的 Cyprinodon 鳉鱼适应辐射为对象，检验广食性奠基种群中形态与生态的“最小阻力线”（variance–covariance 结构）是否约束了物种分化的方向。结果显示，广食种群颅面形态变异的主轴与物种均值颅面分化的主轴几乎不对应，不符合经典遗传最小阻力线理论的预期；但广食种群内的食性变异与各辐射中食性分化的主要非度量轴高度一致。尽管各辐射均演化出双壳类专食、浮游动物食性、软体动物/介形类专食和食鳞等独特营养特化种，而广食种群极少摄食这些资源，作者认为奠基种群既有的生态方差–协方差结构可能部分约束并预测适应辐射中物种分化与食性特化的方向，并提出了检验生态最小阻力线的初步框架。
-
-标签：营养与饲料]]></description>
-      <category>营养与饲料</category>
-    </item>
-    <item>
-      <title>Combined effect of temperature and salinity on the intermediate metabolism response in Antarctic fish Harpagifer antarcticus</title>
-      <link>https://doi.org/10.1111/jfb.70757</link>
-      <guid isPermaLink="false">10.1111/jfb.70757</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Biology · 2026-12-16
-
-以南极鱼Harpagifer antarcticus为对象，考察温度升高与盐度降低联合作用下的中间代谢响应。代谢变化具有组织特异性，肝脏是主要代谢组织，其糖类、脂质和氨基酸代谢均发生改变，肌肉和血浆也出现一定响应；但与硬骨鱼通常以肝脏为能量交换中心不同，本研究中肌肉成为能量交换部位。结果表明全球变暖及伴随的盐度下降可能影响南极鱼类的适合度，可为气候变化减缓相关的保护与政策提供依据。
-
-标签：生物学与生理、气候变化与环境、极地与南大洋]]></description>
-      <category>生物学与生理</category>
-      <category>气候变化与环境</category>
-      <category>极地与南大洋</category>
-    </item>
-    <item>
-      <title>Evaluating fertilization and hatching performance of hilsa shad, Tenualosa ilisha (Hamilton, 1822) egg using cryopreserved milt in river Ganga, India</title>
-      <link>https://doi.org/10.1111/jfb.70761</link>
-      <guid isPermaLink="false">10.1111/jfb.70761</guid>
-      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Biology · 2026-12-16
-
-针对野生雌雄亲鱼成熟不同步、可用性有限制约人工繁殖的问题，评估了冷冻保存的云鲥（Tenualosa ilisha）精液用于人工授精与孵化的可行性。取成熟野生雄鱼精液，以二甲基亚砜为抗冻剂，采用 Extender 7 和 Extender 9C 两种稀释液按改良鱼类精液冷冻方案保存；解冻后精子活力分别为 69.25±2.50% 和 73.50±1.73%，两者无显著差异。冷冻精液受精率（Extender 7 为 75.0±6.32%，Extender 9C 为 74.50±7.31%）与孵化率（52.83±8.47% 和 47.50±11.78%）与新鲜精液（受精率 71.83±11.84%、孵化率 43.67±11.5%）相当，各处理间差异不显著（p>0.05），并分别获得约 650 和 700 尾仔鱼。结果表明冷冻云鲥精液仍保有足够受精能力并可产出存活仔鱼，经进一步优化验证后可用于缓解亲鱼同步性限制、支撑苗种生产与种质保护。
-
-标签：水产养殖、印度洋与南亚]]></description>
-      <category>水产养殖</category>
-      <category>印度洋与南亚</category>
     </item>
   </channel>
 </rss>
