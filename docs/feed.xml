@@ -5,8 +5,20 @@
     <link>https://fc-han.github.io/fishery-paper/</link>
     <description>每天自动抓取渔业 / 水产 / 海洋领域新论文，AI 中文速览 + 多维标签</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://fc-han.github.io/fishery-paper/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Integrated Energy Efficiency and Failure-Risk Assessment of Renewable Energy-Based Fish Processing Systems</title>
+      <link>https://doi.org/10.22437/p6j76645</link>
+      <guid isPermaLink="false">10.22437/p6j76645</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Jurnal Bio-Geo Material Dan Energi · 2026-12-27
+
+针对印尼巴厘岛一处鱼类加工设施，评估其基于可再生能源的能源供应特征、能源利用效率及设备失效风险，采用描述性定量分析、现场观察、设备清单、运行记录与技术评估等方法。该设施配置76.8 kWp并网光伏系统（接入PLN电网，197 kVA并网容量）及100 kVA柴油发电机；2023年光伏发电量4,212.16 kWh，PLN年电费支出252,556,766印尼盾；主要设备总装机额定功率78.505 kW，其中鼓风冻结器（ABF）与冷库占89.88%。FMEA识别电缆及连接件与冷库为最高优先级部件（暂定RPN均为240），其次为ABF（225），表明能源监测、电气基础设施维护与制冷可靠性对提升能效和运行可持续性至关重要。
+
+标签：加工品质与食品]]></description>
+      <category>加工品质与食品</category>
+    </item>
     <item>
       <title>To stock or not? Evaluating the contribution of stocked unfed fry to juvenile brown trout Salmo trutta populations in upland stream</title>
       <link>https://doi.org/10.1111/jfb.70777</link>
@@ -90,6 +102,31 @@
       <category>营养与饲料</category>
       <category>生态与栖息地</category>
       <category>鲑鳟鱼类</category>
+    </item>
+    <item>
+      <title>Fisheries, Livelihoods, and Food Security in Yemen: A Conflict-Sensitive Analysis of a Fragile Coastal Economy</title>
+      <link>https://doi.org/10.36948/ijfmr.2026.v08i06.95034</link>
+      <guid isPermaLink="false">10.36948/ijfmr.2026.v08i06.95034</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[International Journal For Multidisciplinary Research · 2026-12-26
+
+基于FAO、世界银行、IFAD和联合国也门机构等经核实的二手数据，采用描述性分析方法考察也门渔业与生计、粮食安全的关系，主张渔业不应仅被视为生产性经济部门，而应作为连接收入、食物可获得性、家庭购买力、营养、出口与沿海韧性的生计安全系统。分析显示，鱼产量由2014年的195,370吨锐减至2019年的83,865吨，同期出口量由97,685吨降至31,988吨，反映冲突时期捕捞社区、价值链主体与本地市场遭受的严重冲击；FAO预计2025年9月至2026年2月将有1,810万人处于IPC第3阶段及以上。结论认为渔业复苏需通过登陆点与冷链投资、合作社治理、妇女与青年参与、可持续资源管理和国内市场准入纳入国家粮食安全规划。
+
+标签：经济与社会政策]]></description>
+      <category>经济与社会政策</category>
+    </item>
+    <item>
+      <title>From Marine Pollutant to Filtration Material: Upcycling Discarded PA6 Fishing Nets into Microfiltration Membranes for Microplastic Removal</title>
+      <link>https://doi.org/10.1021/acsaenm.6c01098</link>
+      <guid isPermaLink="false">10.1021/acsaenm.6c01098</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[ACS Applied Engineering Materials · 2026-12-26
+
+废弃聚酰胺-6（PA6）渔网经非溶剂诱导相分离（NIPS）工艺（聚合物浓度8–14 wt%、凝胶时间0–10 min）转化为微滤膜，光谱、形貌、热学与力学分析证实该升级回收过程保留了PA6特征化学结构并可调控膜结构。提高聚合物浓度与凝胶时间可调节孔径结构、机械强度和水通量，所选膜的水力通量最高达56.9 L·m⁻²·h⁻¹，对聚苯乙烯微塑料的截留率多数超过90%，部分配方对500 nm和200 nm颗粒的透过液浓度低于估算的分析检测限。截留机制可能涉及孔径限制、颗粒-膜静电相互作用及表面颗粒累积，表明废弃渔网可作为膜法水处理的聚合物原料。
+
+标签：污染与毒理、捕捞技术与兼捕]]></description>
+      <category>污染与毒理</category>
+      <category>捕捞技术与兼捕</category>
     </item>
     <item>
       <title>Green synthesis and characterization of rosemary ( Rosmarinus officinalis L.)-mediated copper oxide nanoparticles and evaluation of their antibacterial activity against major fish pathogens</title>
@@ -1043,49 +1080,6 @@ eDNA metabarcoding 可在不采集个体的情况下刻画鱼类群落，但生�
 
 标签：综合/其他]]></description>
       <category>综合/其他</category>
-    </item>
-    <item>
-      <title>Nutritional, biochemical and microbial quality changes in wild pangas ( Pangasius pangasius ) fish mince during frozen storage</title>
-      <link>https://doi.org/10.3153/ar27003</link>
-      <guid isPermaLink="false">10.3153/ar27003</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Aquatic Research · 2026-12-22
-
-对孟加拉国梅克纳河口3个地点采集的9尾野生巴沙鱼（Pangasius pangasius）鱼糜混合制成3个独立复合生物学重复，在−18 °C冻藏150天，于0、30、60、90、120和150天按AOAC及相关方法测定近似成分、生化品质与微生物指标。结果显示近似成分随冻藏时间发生显著变化（p<0.05），其余生化与微生物品质指标亦随贮藏期改变，表明长期冻藏会削弱野生巴沙鱼糜的营养与品质特性。
-
-标签：加工品质与食品、营养与饲料、鲶形目鱼类]]></description>
-      <category>加工品质与食品</category>
-      <category>营养与饲料</category>
-      <category>鲶形目鱼类</category>
-    </item>
-    <item>
-      <title>Polycyclic Aromatic Hydrocarbons in Fish from the Orashi River, Niger Delta, Nigeria: Species-Specific Patterns and a Screening-Level Dietary</title>
-      <link>https://doi.org/10.64388/ire1726446</link>
-      <guid isPermaLink="false">10.64388/ire1726446</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Iconic Research and Engineering Journals · 2026-12-22
-
-对尼日利亚尼日尔三角洲Orashi河5个采样点、雨季与旱季采集的Schilbe mystus和Brycinus nurse肌肉组织中16种优先PAHs的报道浓度进行了汇总，总PAH浓度为1.23–17.57 µg/kg，最低值出现在Oshiobele，最高值17.57 ± 0.48 µg/kg见于Odhieke旱季S. mystus。因缺乏重复水平观测和完整推断检验输出，站点、季节与物种间差异未作统计学显著性判定。基于报道的苯并[a]芘（BaP）浓度，按摄入率0.0685 kg/day、成人体重70 kg及口服参考剂量3 × 10⁻⁴ mg/kg-day复算的膳食筛查显示，最大BaP摄入量为2.447 × 10⁻⁶ mg/kg-day，危害商为8.16 × 10⁻³；癌症风险估算因原计算采用旧版斜率因子且暴露时长与终生平均细节不明而需谨慎解读。结果仅为采样鱼类PAH赋存的描述性提示。
-
-标签：污染与毒理、营养与饲料、非洲海域]]></description>
-      <category>污染与毒理</category>
-      <category>营养与饲料</category>
-      <category>非洲海域</category>
-    </item>
-    <item>
-      <title>Restoration of gut microbiome of Pacific whiteleg shrimp, Penaeus vannamei following therapeutic exposure to aquaculture antibiotic, oxytetracycline</title>
-      <link>https://doi.org/10.3389/fmicb.2026.1988603</link>
-      <guid isPermaLink="false">10.3389/fmicb.2026.1988603</guid>
-      <pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Microbiology · 2026-12-22
-
-以凡纳滨对虾（Penaeus vannamei）为对象，结合可培养方法与16S rRNA基因扩增子测序，评估治疗性土霉素（OTC）暴露后肠道菌群及耐药性的恢复动态。OTC暴露导致总异养菌数短暂下降、推测弧菌属（Vibrio spp.）数量上升，均持续至处理后第10天（DPT）；处理组OTC耐药菌显著高于对照组也仅维持至10 DPT，耐药分离株以弧菌属为主（73%），tet B为主要耐药决定因子（69%），且耐药株对美罗培南和氟苯尼考100%敏感、对氨苄西林和红霉素耐药。早期暴露后肠道菌群多样性（Shannon、Simpson指数及Bray–Curtis分析）与分类组成发生改变，至20 DPT逐步改善，KEGG基因、通路与酶丰富度亦呈暂时性下降后恢复，而功能均匀度相对稳定。结果表明治疗性OTC暴露引起肠道菌群结构、多样性与预测功能潜力的短暂重塑，体现虾类肠道菌群的恢复力及诱导耐药性的暂时性，提示在对虾养殖抗生素治疗中需加以考虑。
-
-标签：疾病与免疫、水产养殖、保护与恢复、虾类]]></description>
-      <category>疾病与免疫</category>
-      <category>水产养殖</category>
-      <category>保护与恢复</category>
-      <category>虾类</category>
     </item>
   </channel>
 </rss>
