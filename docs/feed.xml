@@ -5,8 +5,22 @@
     <link>https://fc-han.github.io/fishery-paper/</link>
     <description>每天自动抓取渔业 / 水产 / 海洋领域新论文，AI 中文速览 + 多维标签</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://fc-han.github.io/fishery-paper/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Research Progress and Future Priorities for Rainbow Trout (Oncorhynchus mykiss) Aquaculture in Nepal</title>
+      <link>https://doi.org/10.3126/njaf.v13i1.103522</link>
+      <guid isPermaLink="false">10.3126/njaf.v13i1.103522</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description><![CDATA[Nepalese Journal of Aquaculture and Fisheries · 2027-01-01
+
+尼泊尔虹鳟（Oncorhynchus mykiss）养殖自约四十年前引种以来，已从试验性养殖发展为商业化冷水性水产产业，在改善生计、增加收入、促进旅游和山地农业多元化方面发挥重要作用。该综述梳理了尼泊尔虹鳟养殖从起步至今的研究进展，涵盖流水槽养殖优化、放养密度管理、孵化场建设、低成本替代饲料配方、功能性饲料添加剂、苗种运输技术以及疾病诊断与防控，并涉及网箱养殖、水库养殖、昆虫源饲料、植物源添加剂和遗传改良品系等新兴方向。现有研究在遗传改良、气候变化适应、预防性健康管理、生殖生物技术、环境影响评估及社会经济与价值链研究等方面仍存在明显空白，未来应重点开发并推广本地适宜、商业可行且环境可持续的技术，以保障尼泊尔虹鳟产业的长期可持续性、韧性与全球竞争力。
+
+标签：水产养殖、经济与社会政策、鲑鳟鱼类]]></description>
+      <category>水产养殖</category>
+      <category>经济与社会政策</category>
+      <category>鲑鳟鱼类</category>
+    </item>
     <item>
       <title>Technology Development Directions for Offshore Wind-Fisheries-Aquaculture Integration: Based on Expert Technology Demand Survey</title>
       <link>https://doi.org/10.9765/kscoe.2026.38.6.277</link>
@@ -194,6 +208,45 @@ The increasing integration of electric vehicle (EV) and renewable energy sources
 
 标签：综合/其他]]></description>
       <category>综合/其他</category>
+    </item>
+    <item>
+      <title>Fishing métiers reveal long-term restructuring of a multispecies fishery in a rapidly warming ecosystem</title>
+      <link>https://doi.org/10.1016/j.fishres.2026.107976</link>
+      <guid isPermaLink="false">10.1016/j.fishres.2026.107976</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fisheries Research · 2026-12-31
+
+基于澳大利亚东南部（全球变暖最快的海域之一）联邦管辖多鱼种底层拖网渔业36年的日志数据，采用多元聚类识别不同捕捞作业类型（métier），并用重心分析追踪其时空动态。结果显示渔业结构发生显著重组：由多样化、专门化的métier转向更少、更泛化的策略；历史上重要的métier（如jackass morwong, Nemadactylus macropterus）衰退，而围绕由兼捕丢弃转为具商业价值副产品的物种（如ocean jacket, Nelusetta ayraud）出现了新métier。空间上捕捞活动广泛再分布，19个métier中有5个以每十年41–111 km的速度向极地移动，4个转向更深水域。métier层面分析可作为追踪渔业重组、识别新兴机会并制定针对性管理措施的操作性工具。
+
+标签：气候变化与环境]]></description>
+      <category>气候变化与环境</category>
+    </item>
+    <item>
+      <title>Physiological and Reproductive Performance of Pikeperch (Sander lucioperca) Broodstock Under Different LED Light Spectra</title>
+      <link>https://doi.org/10.3390/fishes0004786582</link>
+      <guid isPermaLink="false">10.3390/fishes0004786582</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-31
+
+在标准化周年光温制度下，将首次产卵的梭鲈（Sander lucioperca）亲鱼分别暴露于白、蓝、红三种LED光谱191天，每种光谱对应一个独立RAS（每处理240尾），评估生长、体况指数、血浆应激、免疫与电解质指标及繁殖性状，并对117尾激素诱导雌鱼测定繁殖性能。体质量与全长未受光谱显著影响，独立采样鱼体质量均值在第20周前持续上升，而第26周横断面采样均值较低；Fulton体况因子（CF1与CF2）存在处理间差异。
+
+标签：水产养殖、生物学与生理、其他淡水鱼]]></description>
+      <category>水产养殖</category>
+      <category>生物学与生理</category>
+      <category>其他淡水鱼</category>
+    </item>
+    <item>
+      <title>Fish Skin Immunity: From Mucosal Defenses and Microbiome to Inflammation and Tissue Repair</title>
+      <link>https://doi.org/10.3390/fishes0004790095</link>
+      <guid isPermaLink="false">10.3390/fishes0004790095</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fishes · 2026-12-31
+
+真骨鱼类皮肤是空间组织化的主动黏膜免疫系统，上皮细胞、免疫组分、黏液、微生物群与环境信号相互作用以维持或恢复稳态；综述梳理了常驻免疫细胞、可溶性效应分子和共生菌群在动态保护屏障中的作用，皮肤黏液中的黏蛋白、抗菌肽、酶和抗体调控宿主-微生物互作，常驻菌群则参与定植抗性与免疫调节。损伤后炎症与组织修复协同，通过角质形成细胞迁移、细胞增殖和细胞外基质重塑促进伤口愈合，恢复皮肤完整性、黏液组成与微生物平衡。鉴于研究对象多为经济物种，综述还讨论了温度、盐度、应激和营养等环境与养殖生产因素对皮肤免疫功能、微生物群落及再生能力的影响，强调为养殖鱼类健康与水产养殖可持续性提供适宜条件；文献范围聚焦近15年发表的科学论文。
+
+标签：疾病与免疫、综述与元分析]]></description>
+      <category>疾病与免疫</category>
+      <category>综述与元分析</category>
     </item>
     <item>
       <title>Experimental Implementation of Random Forest Algorithm for Predicting Animal Nutritional Needs and Fisheries Production</title>
@@ -433,6 +486,20 @@ The increasing integration of electric vehicle (EV) and renewable energy sources
 
 标签：水产养殖]]></description>
       <category>水产养殖</category>
+    </item>
+    <item>
+      <title>Mushy halibut syndrome in commercial Greenland halibut catches in Norwegian fisheries: A re-emerging quality issue</title>
+      <link>https://doi.org/10.1016/j.fishres.2026.107971</link>
+      <guid isPermaLink="false">10.1016/j.fishres.2026.107971</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fisheries Research · 2026-12-30
+
+
+
+标签：加工品质与食品、鲆鲽类、极地与南大洋]]></description>
+      <category>加工品质与食品</category>
+      <category>鲆鲽类</category>
+      <category>极地与南大洋</category>
     </item>
     <item>
       <title>Assessment of Fishery Management Practices, Sustainability and Intervention Options for Lake Tana Fisheries, Ethiopia</title>
@@ -756,6 +823,30 @@ The increasing integration of electric vehicle (EV) and renewable energy sources
       <category>中国近海与内陆</category>
     </item>
     <item>
+      <title>Fish acoustic activity and signal structure of two dominant sonotypes vary across temporal scales on a subtropical rocky reef</title>
+      <link>https://doi.org/10.1016/j.ecolind.2026.116032</link>
+      <guid isPermaLink="false">10.1016/j.ecolind.2026.116032</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Ecological Indicators · 2026-12-29
+
+在西南大西洋亚热带岩礁记录的两个优势鱼类声型（最可能分别由石首鱼科 Sciaenidae 和鼬鳚科 Ophidiidae 产生）中，考察了昼夜、年际与月相尺度上的发声活动及信号结构变化。两型在昼夜尺度上均以黄昏前后活动为主（声型1的发声窗口更宽），但年际格局明显分化：声型1在晚春至夏季活动较高，声型2在9月达到峰值；在各自选取的月相采样月份内，两型均在新月日发声活动最高，但因各月相仅采样一次，该结果仅为描述性。信号结构同样随时间变化，两型的脉冲周期（pulse period）在季节间差异显著并随水温升高而缩短，与发声肌收缩速率的温度依赖性一致；因此录音间的差异不能直接解释为分类或行为差异，需考虑时间与环境背景。
+
+标签：综合/其他]]></description>
+      <category>综合/其他</category>
+    </item>
+    <item>
+      <title>Extending multispecies stock assessment to predators with limited diet data</title>
+      <link>https://doi.org/10.1016/j.fishres.2026.107972</link>
+      <guid isPermaLink="false">10.1016/j.fishres.2026.107972</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fisheries Research · 2026-12-29
+
+
+
+标签：种群评估与管理]]></description>
+      <category>种群评估与管理</category>
+    </item>
+    <item>
       <title>Nutritional Characterization and Proximate Composition of Pomfret (Family: Stromateidae) Oil Extracted through Traditional Wet Rendering: Implications for Value Addition in Marine Fisheries</title>
       <link>https://doi.org/10.48175/ijarsct-42139</link>
       <guid isPermaLink="false">10.48175/ijarsct-42139</guid>
@@ -986,102 +1077,6 @@ The increasing integration of electric vehicle (EV) and renewable energy sources
 
 标签：加工品质与食品]]></description>
       <category>加工品质与食品</category>
-    </item>
-    <item>
-      <title>Evaluación Preliminar de Cultivos Suspendidos con Movimiento de Ostión Americano ( Crassostrea virginica ) en Veracruz, México</title>
-      <link>https://doi.org/10.19136/ta.a4n2.5771</link>
-      <guid isPermaLink="false">10.19136/ta.a4n2.5771</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Tropical Aquaculture · 2026-12-27
-
-在墨西哥韦拉克鲁斯州两处沿海潟湖设置两个带运动的悬挂式美洲牡蛎（Crassostrea virginica）养殖模块，并实施卫生规程，以初步评估野生来源牡蛎的生长与健康状况。105天养殖期内两个模块的体长、壳厚和总重均增长，模块I分别增加7.00 mm、4.27 mm和8.70 g，模块II增加7.54 mm、4.58 mm和12.53 g，总重增幅最显著；卫生规程的规范实施可能改善了软组织的色泽、质地和大小。养殖点理化条件处于适宜生长范围，模块II还观察到稚贝附着及后续生长，表明该养殖方式在韦拉克鲁斯潟湖系统中具有可行性。
-
-标签：综合/其他、贝类]]></description>
-      <category>综合/其他</category>
-      <category>贝类</category>
-    </item>
-    <item>
-      <title>Information disclosure and consumer valuation of ecological production processes in aquaculture: evidence from a discrete choice experiment</title>
-      <link>https://doi.org/10.3389/fsufs.2026.2053585</link>
-      <guid isPermaLink="false">10.3389/fsufs.2026.2053585</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Sustainable Food Systems · 2026-12-27
-
-基于中国新安江流域鳙鱼样本，采用离散选择实验（931名受访者、7,448个选择任务）结合面板随机参数logit模型，考察消费者对生态生产过程信息的支付意愿（WTP）。生态生产过程属性的总体边际支付意愿为11.94元/500克（95% CI：9.24–14.65），补充生态信息使该值由8.14元/500克升至15.90元/500克，组间差异7.75元/500克（95% CI：3.47–12.04），在分组价格模型（8.63元/500克，p=0.0061）与相关WTP空间模型（6.55元/500克，p=0.0076）下均显著。生产过程信息与可追溯性呈正向交互、与绿色食品认证呈负向交互，表明生态信息的价值部分取决于其与伴随产品属性的组合呈现方式。
-
-标签：经济与社会政策、水产养殖]]></description>
-      <category>经济与社会政策</category>
-      <category>水产养殖</category>
-    </item>
-    <item>
-      <title>To stock or not? Evaluating the contribution of stocked unfed fry to juvenile brown trout Salmo trutta populations in upland stream</title>
-      <link>https://doi.org/10.1111/jfb.70777</link>
-      <guid isPermaLink="false">10.1111/jfb.70777</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Biology · 2026-12-26
-
-电捕调查结合微卫星亲子鉴定评估了北爱尔兰Kells河水系高地支流中放流未投喂褐鳟（Salmo trutta）仔鱼对秋季幼鱼群体的贡献：2013年在两条支流放流1200尾，仅5尾幼鱼（放流河段样本的7%–9%）被判定源自孵化场亲本；2014年在单条支流放流2850尾，6个月后采样的748尾幼鱼中382尾经基因分型、333尾（87%）用于亲子分析，仅4尾为孵化场来源且均位于放流监测河段。将位点特异性归属比例按基于耗竭法的河段丰度估算外推，约合32尾孵化场来源幼鱼，相对放流数量的表观放流后留存率仅1.1%；2014年世代同胞分析估计有效繁殖者数（N_b）为98（95% CI：75–129）。由于未分别估算死亡、迁出与不完全检出，表观留存率不能解释为真实存活率；两年合计放流仔鱼仅占秋季幼鱼样本的很小比例，表明在所研究条件下其短期贡献有限，提示在自然幼鱼产量较高的水系中，保护与恢复栖息地及自然繁殖过程可能比常规孵化场补充更具长期效益。
-
-标签：种群评估与管理、水产养殖、遗传与基因组、鲑鳟鱼类、淡水与湖泊河流]]></description>
-      <category>种群评估与管理</category>
-      <category>水产养殖</category>
-      <category>遗传与基因组</category>
-      <category>鲑鳟鱼类</category>
-      <category>淡水与湖泊河流</category>
-    </item>
-    <item>
-      <title>Low-cost field respirometry for wild fish: Validation of a rapid closed-chamber approach</title>
-      <link>https://doi.org/10.1111/2041-210x.70465</link>
-      <guid isPermaLink="false">10.1111/2041-210x.70465</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Methods in Ecology and Evolution · 2026-12-26
-
-针对野外鱼类代谢率难以快速测定的问题，比较了野外封闭式呼吸室法与实验室间歇流呼吸室法对三种鱼类的测定结果。野外测得的常规代谢率与实验室测定的标准代谢率和常规代谢率均呈正相关，且具有显著重复性。该低成本野外封闭式呼吸室法可用于大规模评估代谢、适合度与环境变异之间的关系，有助于预测气候变化下淡水鱼类的能量学特征和种群持续性。
-
-标签：生物学与生理]]></description>
-      <category>生物学与生理</category>
-    </item>
-    <item>
-      <title>Aquaculture practices and wildlife interactions: a preliminary study with a focus on Marsh Crocodiles Crocodylus palustris in central Gujarat, India</title>
-      <link>https://doi.org/10.11609/jott.10736.18.12.30374-30382</link>
-      <guid isPermaLink="false">10.11609/jott.10736.18.12.30374-30382</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Threatened Taxa · 2026-12-26
-
-在印度古吉拉特邦中部巴鲁奇和瓦多达拉两县的小范围内，基于2022年1月至2026年3月共51个月的初步数据，考察内陆淡水养殖中的野生动物冲突。记录到21种食虫和食鱼物种直接或间接卷入商业养鱼冲突，包括17种鸟类、3种爬行动物和1种哺乳动物，其中7种（33.33%）因IUCN受威胁等级需特别保护。研究强调需重点研究内陆水产养殖与食鱼物种（尤其是印度《野生动物保护法》附表I物种）的相互作用，并特别关注与泽鳄（Crocodylus palustris）的冲突；养鱼业作为增长中的经济部门，若缺乏规范可能对野生动物造成显著危害。
-
-标签：水产养殖、经济与社会政策、印度洋与南亚]]></description>
-      <category>水产养殖</category>
-      <category>经济与社会政策</category>
-      <category>印度洋与南亚</category>
-    </item>
-    <item>
-      <title>Knowledge and practices of biosecurity in aquaculture in Loumbila commune: farmers’ perceptions and health management implications, Burkina Faso</title>
-      <link>https://doi.org/10.12688/f1000research.181685.2</link>
-      <guid isPermaLink="false">10.12688/f1000research.181685.2</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[F1000Research · 2026-12-26
-
-2025年6—7月在布基纳法索Loumbila公社对23名活跃养殖户开展横断面调查，结合结构化问卷（KoBo Toolbox）与现场观察，用描述性统计和卡方检验评估养殖户对生物安全的知识、认知及内外部生物安全实践。该地区以浮式网箱和土池养殖为主，水产疾病反复暴发威胁其可持续性，而养殖户对生物安全的执行并不一致。
-
-标签：水产养殖、疾病与免疫]]></description>
-      <category>水产养殖</category>
-      <category>疾病与免疫</category>
-    </item>
-    <item>
-      <title>Otolith-based life-history traits of the buccaneer anchovy Encrasicholina punctifer fowler, 1938 (Engraulidae) from Nha Trang Bay, South-Central Vietnam</title>
-      <link>https://doi.org/10.1111/jfb.70782</link>
-      <guid isPermaLink="false">10.1111/jfb.70782</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Fish Biology · 2026-12-26
-
-基于耳石日轮对越南中南部芽庄湾的布氏侧带小公鱼（Encrasicholina punctifer）进行年龄鉴定，估算其种群结构、体长–体重关系、生长、繁殖与死亡特征。样本全长7.0–10.9 cm，雌雄间体长、体重和年龄分布无显著差异，但雄性显著多于雌性（性比1:0.73）；合并样本呈等速生长，Von Bertalanffy生长参数为L∞=14.3 cm、W∞=19.4 g、K=3.11 year⁻¹、t₀=−0.01 year。雄性性腺成熟指数（GSI，6.74±0.33）显著高于雌性（4.93±0.24），雌性GSI随体长增加显著下降；总死亡、自然死亡和捕捞死亡系数分别为21.0、4.48和16.5 year⁻¹，开发率0.79，显示采样种群承受较大捕捞压力。耳石年龄估算表明该种生长极快、成熟早、死亡率高、生活史周期很短，且耳石法与体长频率法在年龄鉴定上的方法学差异可能超过种群间的生物学差异，提示标准化耳石年龄鉴定对生活史比较研究、stock assessment和渔业管理的重要性。
-
-标签：种群评估与管理、生物学与生理、饵料鱼类、东南亚与西太]]></description>
-      <category>种群评估与管理</category>
-      <category>生物学与生理</category>
-      <category>饵料鱼类</category>
-      <category>东南亚与西太</category>
     </item>
   </channel>
 </rss>
