@@ -5,8 +5,61 @@
     <link>https://fc-han.github.io/fishery-paper/</link>
     <description>每天自动抓取渔业 / 水产 / 海洋领域新论文，AI 中文速览 + 多维标签</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://fc-han.github.io/fishery-paper/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Development and Physicochemical Characterization of Seaweed-Based Coatings for Quality Preservation of Fish Meatballs during Refrigerated Storage</title>
+      <link>https://doi.org/10.9734/jabb/2027/v30i14872</link>
+      <guid isPermaLink="false">10.9734/jabb/2027/v30i14872</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Advances in Biology & Biotechnology · 2027-01-02
+
+以红藻（Eucheuma cottonii）制备可食性涂膜，采用含20%甘油和1%乙酸的涂膜液，设置0%、1%、2%、3%四个浓度处理，在25–27°C下贮藏5天，考察其对鱼丸咀嚼性、pH、色泽、失重、水分含量和硬度的影响。涂膜浓度与贮藏时间对多项理化指标有显著影响（p<0.05，摘要此处截断）。
+
+标签：加工品质与食品、藻类与海藻]]></description>
+      <category>加工品质与食品</category>
+      <category>藻类与海藻</category>
+    </item>
+    <item>
+      <title>Water Quality and Culture Management of Lepidocephalichthys thermalis: Aquaculture Perspectives</title>
+      <link>https://doi.org/10.56557/upjoz/2027/v48i16030</link>
+      <guid isPermaLink="false">10.56557/upjoz/2027/v48i16030</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
+      <description><![CDATA[UTTAR PRADESH JOURNAL OF ZOOLOGY · 2027-01-02
+
+印度刺鳅（Lepidocephalichthys thermalis）为底栖淡水鱼，具水产养殖多样化潜力，但界定可靠水质与养殖实践的证据仍有限。该叙述性小型综述以聚焦文献法梳理温度、溶解氧、pH、碱度、硬度、含氮废物、底质及生产系统等物种特异性观察，并明确区分比较性养殖证据。现有研究仅描述操作性水质条件，尚未建立经各生活史阶段验证的耐受阈值或最适范围；沙质底质支持养成并改善生长指标，砾石底质在人工繁殖中支持产卵，发酵米糠 copefloc 处理在所评估配方中表现较优，但未证明可跨养殖系统重复。其他养殖类群的比较结果可提供机制性参考，但不能替代本物种的直接试验，负责任的中试养殖需综合监测水质、增氧、投喂、废物积累与底质状况，并需在受控环境梯度下开展重复实验以确定分阶段需求、区分交互管理效应并建立循证养殖规程。
+
+标签：水产养殖、加工品质与食品、综述与元分析]]></description>
+      <category>水产养殖</category>
+      <category>加工品质与食品</category>
+      <category>综述与元分析</category>
+    </item>
+    <item>
+      <title>Size selectivity of haddock and cod at fishing depth and the sea surface in the Norwegian demersal seine fishery</title>
+      <link>https://doi.org/10.1016/j.fishres.2026.107979</link>
+      <guid isPermaLink="false">10.1016/j.fishres.2026.107979</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
+      <description><![CDATA[Fisheries Research · 2027-01-02
+
+
+
+标签：捕捞技术与兼捕、鳕鱼类]]></description>
+      <category>捕捞技术与兼捕</category>
+      <category>鳕鱼类</category>
+    </item>
+    <item>
+      <title>Sodium Butyrate Reduces Grass Carp Reovirus Accumulation and Improves Outcomes in Rare-Minnow Direct-Challenge and Shared-Water Exposure Models</title>
+      <link>https://doi.org/10.1111/jfd.70358</link>
+      <guid isPermaLink="false">10.1111/jfd.70358</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
+      <description><![CDATA[Journal of Fish Diseases · 2027-01-02
+
+丁酸钠在草鱼肾细胞（CIK）中可降低GCRV-JX01胞外VP7 RNA及胞内VP2、VP4、VP7、NS31 RNA与VP7、NS31蛋白水平，并减轻感染相关细胞病变，且越早、持续暴露对VP7 RNA的抑制越强。在稀有鮈鲫直接攻毒GCRV-JX02模型中，丁酸钠共处理提高存活率、降低组织病毒RNA并减轻组织病理改变。在隔网共水暴露模型中，丁酸钠处理受体鱼的存活率高于PBS组，第7天肝、肠、肌、脑混合样本GCRV RNA更低，第5天GCRV阳性比例由24%降至8%，提示丁酸钠作为受体导向的抗病毒干预值得进一步评估。
+
+标签：疾病与免疫、鲤科鱼类]]></description>
+      <category>疾病与免疫</category>
+      <category>鲤科鱼类</category>
+    </item>
     <item>
       <title>Research Progress and Future Priorities for Rainbow Trout (Oncorhynchus mykiss) Aquaculture in Nepal</title>
       <link>https://doi.org/10.3126/njaf.v13i1.103522</link>
@@ -247,6 +300,21 @@ The increasing integration of electric vehicle (EV) and renewable energy sources
 标签：疾病与免疫、综述与元分析]]></description>
       <category>疾病与免疫</category>
       <category>综述与元分析</category>
+    </item>
+    <item>
+      <title>Dietary Overlap and Trophic Relationships Between Endemic and Introduced Fish in Ancient Lake Poso, Central Sulawesi, Indonesia</title>
+      <link>https://doi.org/10.4308/hjb.34.1.255-266</link>
+      <guid isPermaLink="false">10.4308/hjb.34.1.255-266</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <description><![CDATA[HAYATI Journal of Biosciences · 2026-12-31
+
+对印度尼西亚中苏拉威西波索古湖3种特有鱼与3种引入鱼的消化道内含物分析显示，所有种类均以浮游生物食性为主：草食-浮游食性的特有鱼主要摄食浮游植物，而杂食-浮游食性的引入鱼食谱还包括浮游动物和鱼卵。特有鱼的生态位宽度较窄（0.15–0.27，特化型），引入鱼较宽（0.44–0.67，中等至泛化型），食物资源高度重叠提示二者可能存在竞争。作者据此主张停止并禁止向波索湖继续引入非本地种，开展常规种群监测与公众教育，并建议用整合较长时间摄食信息的稳定同位素分析弥补胃含物分析仅反映短期摄食的局限。
+
+标签：生态与栖息地、营养与饲料、疾病与免疫、东南亚与西太]]></description>
+      <category>生态与栖息地</category>
+      <category>营养与饲料</category>
+      <category>疾病与免疫</category>
+      <category>东南亚与西太</category>
     </item>
     <item>
       <title>Experimental Implementation of Random Forest Algorithm for Predicting Animal Nutritional Needs and Fisheries Production</title>
@@ -1012,71 +1080,6 @@ The increasing integration of electric vehicle (EV) and renewable energy sources
 
 标签：疾病与免疫]]></description>
       <category>疾病与免疫</category>
-    </item>
-    <item>
-      <title>Shield-body sealing material for TBM in water-rich coastal strata: development and sealing mechanism</title>
-      <link>https://doi.org/10.3389/fmars.2026.2065679</link>
-      <guid isPermaLink="false">10.3389/fmars.2026.2065679</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Marine Science · 2026-12-28
-
-针对富水滨海地层TBM盾体周围浆液迁移难以控制的问题，研制了由膨润土、稳定剂、分散剂和添加剂组成的盾体密封材料，并采用L9(3⁴)正交设计考察配比对流动性、黏度和冲刷损失的影响。结果显示添加剂掺量对流动性与黏度影响最大，水膨润土比对冲刷损失影响最大；以冲刷损失最小为优先，优选配比为水膨润土比2.5:1、稳定剂0.6%、分散剂0.4%、添加剂掺比1:10，对应流动性90 mm、黏度380 dPa·s、冲刷损失0.59%。基于Bingham流体假设与平行板缝隙近似，推导了抗地下水冲刷与压力驱动封堵体位移的理论判据并建立统一临界注浆量模型，表明密封稳定性取决于材料屈服应力、环隙开度、封堵体两端有效压差及有效充填长度；卵砾石孔隙压力传递及盐水与变水头条件下的性能尚待验证。
-
-标签：综合/其他、鲸豚与海兽]]></description>
-      <category>综合/其他</category>
-      <category>鲸豚与海兽</category>
-    </item>
-    <item>
-      <title>Coastal water quality measurements at an European sea bass (Dicentrarchus labrax) farm in Sines, Portugal (2018-2019)</title>
-      <link>https://doi.org/10.3389/fmars.2026.1873141</link>
-      <guid isPermaLink="false">10.3389/fmars.2026.1873141</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Frontiers in Marine Science · 2026-12-28
-
-该数据集记录了葡萄牙锡尼什集装箱码头防波堤内欧洲鲈（Dicentrarchus labrax）集约化养殖场2018年6月至2019年7月间6次监测、4个地理参考站位的沿海水质状况，其中3个站位紧邻生产区、1个为海洋参照站，采样覆盖多个水深。核心数据含143条离散采样记录、152条垂向剖面记录和24条浮游植物组成记录，测定指标包括温度、盐度、pH、溶解氧浓度与饱和度、悬浮颗粒物、浊度、溶解态营养盐（NO₃⁻+NO₂⁻、NH₄⁺、PO₄³⁻、SiO₂）、叶绿素a及辅助色素，并附站位坐标、采样时间、深度及方法学元数据、质控信息和检出限标记。该数据集可用于基线表征、生产站与参照站对比以及水产养殖监测数据在环境评估流程中的再利用，但缺少冬季采样、前几次调查站位覆盖不均以及浮游植物组成记录有限，制约了因果推断与季节外推。
-
-标签：加工品质与食品、生态与栖息地、鲈鱼与石斑鱼]]></description>
-      <category>加工品质与食品</category>
-      <category>生态与栖息地</category>
-      <category>鲈鱼与石斑鱼</category>
-    </item>
-    <item>
-      <title>Operational Carbon Footprint of Alternative Feeding Systems in Offshore Marine Cage Aquaculture: A Comparative Case Study from the Aegean Sea</title>
-      <link>https://doi.org/10.35229/jaes.2107301</link>
-      <guid isPermaLink="false">10.35229/jaes.2107301</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Journal of Anatolian Environmental and Animal Sciences · 2026-12-28
-
-在爱琴海Çandarlı海域两座商业离岸网箱养殖场比较了集中式驳船投喂系统（A场）与三船船基投喂系统（B场）的运营碳足迹，采用IPCC Tier 1方法由年柴油消耗估算直接燃料相关温室气体排放，并计算排放强度、燃料利用效率与物流相关燃料消耗等产量归一化指标。A场年运营碳足迹为87.88 t CO₂e，B场为64.21 t CO₂e；尽管A场绝对排放更高、产量规模更大，其排放强度反而低31.6%（43.94 vs 64.21 kg CO₂e t⁻¹鱼），燃料利用效率高46.1%（61.92 vs 42.37 kg鱼 L⁻¹燃料），物流相关燃料消耗分别为1.65与23.60 L t⁻¹鱼。结果表明集中投喂、减少船只活动与场内移动可改善运营碳绩效，投喂系统配置对离岸养殖管理具有重要性；该评估仅涵盖直接燃料相关排放，不构成完整生命周期评价。
-
-标签：水产养殖、地中海与黑海]]></description>
-      <category>水产养殖</category>
-      <category>地中海与黑海</category>
-    </item>
-    <item>
-      <title>Micro-scale Visual Sensing for Precision Aquaculture: Modified YOLOv7-tiny Model for Glass Eel Counting</title>
-      <link>https://doi.org/10.18494/sam6664</link>
-      <guid isPermaLink="false">10.18494/sam6664</guid>
-      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Sensors and Materials · 2026-12-28
-
-
-
-标签：水产养殖、鳗鲡与鲟类]]></description>
-      <category>水产养殖</category>
-      <category>鳗鲡与鲟类</category>
-    </item>
-    <item>
-      <title>Integrated Energy Efficiency and Failure-Risk Assessment of Renewable Energy-Based Fish Processing Systems</title>
-      <link>https://doi.org/10.22437/p6j76645</link>
-      <guid isPermaLink="false">10.22437/p6j76645</guid>
-      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
-      <description><![CDATA[Jurnal Bio-Geo Material Dan Energi · 2026-12-27
-
-针对印尼巴厘岛一处鱼类加工设施，评估其基于可再生能源的能源供应特征、能源利用效率及设备失效风险，采用描述性定量分析、现场观察、设备清单、运行记录与技术评估等方法。该设施配置76.8 kWp并网光伏系统（接入PLN电网，197 kVA并网容量）及100 kVA柴油发电机；2023年光伏发电量4,212.16 kWh，PLN年电费支出252,556,766印尼盾；主要设备总装机额定功率78.505 kW，其中鼓风冻结器（ABF）与冷库占89.88%。FMEA识别电缆及连接件与冷库为最高优先级部件（暂定RPN均为240），其次为ABF（225），表明能源监测、电气基础设施维护与制冷可靠性对提升能效和运行可持续性至关重要。
-
-标签：加工品质与食品]]></description>
-      <category>加工品质与食品</category>
     </item>
   </channel>
 </rss>
